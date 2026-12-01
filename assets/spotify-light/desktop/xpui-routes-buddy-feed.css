@@ -10,6 +10,15 @@
 
 
 
+.v5K3Yqaoxz5kJDzOU6n0:not(#spotify-light-mode-specificity-bump) {
+  background-color: #ffffffb3; /* hardcoded-color: #000000b3 → #ffffffb3 */
+}
+
+.KqtO54TcM8RJiNkg5yFG:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--background-elevated-base); /* css-var: var(--background-elevated-base) */
+  color: var(--text-base); /* css-var: var(--text-base) */
+}
+
 .MeGuf_InmGchhE4kIDS8:not(#spotify-light-mode-specificity-bump) {
   outline: none; /* forwarded-reset: none */
 }
@@ -110,8 +119,4 @@
 
 .HK15UZ5B9vdv2jrDGHlE:focus-visible:not(#spotify-light-mode-specificity-bump) {
   outline: 2px solid #000000; /* hardcoded-color: 2px solid #fff → 2px solid #000000 */
-}
-
-.niErS3XsNe3NXRAVQhWJ:not(#spotify-light-mode-specificity-bump) {
-  color: var(--text-base); /* css-var: var(--text-base) */
 }

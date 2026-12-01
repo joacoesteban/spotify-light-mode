@@ -248,6 +248,19 @@ ul > .QodMs1JHNAVqFAW4HYaS {
 .sRW7T5fzI1yCaw2q4c0v {
   vertical-align: top;
 }
+.eTFvx8Ke5R9NnffWOcDg {
+  display: none;
+}
+.frrW_KCtxEqgb2mWQtQY {
+  display: inline;
+}
+.clkaJFDCbMOWwe46JT6v {
+  display: none;
+}
+._81Bhjp27faCAjehE1cC {
+  margin-top: 16px;
+  display: block;
+}
 .DfPBVapSg3roLrt2Y4z1 {
   background: #2e77d0;
   border-radius: 4px;
@@ -12530,14 +12543,6 @@ a:focus {
   display: block;
   overflow: hidden;
 }
-.GlncfNO3jjAwv_OH6l2Q {
-  border-radius: 4px;
-  block-size: 48px;
-  min-block-size: 48px;
-  inline-size: 48px;
-  min-inline-size: 48px;
-  display: flex;
-}
 .choVBpx94YR9GOcISVBw {
   flex-direction: row;
   align-items: center;
@@ -12553,9 +12558,6 @@ a:focus {
   flex-direction: row;
   align-items: center;
   display: flex;
-}
-.E3jXOMyekqXdAxTQnPHn {
-  border-radius: 50%;
 }
 .y16r_gRK16YoTvaoiUXr {
   max-width: 14px;
@@ -12695,13 +12697,6 @@ a:focus {
   margin-block-start: 8px;
   display: -webkit-box;
   overflow: hidden;
-}
-.SlTJITh3ycGOE8UErGjM {
-  border-radius: 4px;
-  block-size: 48px;
-  min-block-size: 48px;
-  inline-size: 48px;
-  min-inline-size: 48px;
 }
 .u2NRRnxg7RJcJ6IvSwZP {
   align-items: center;
@@ -15269,4 +15264,4 @@ a:focus {
   color: #a7a7a7;
   justify-self: flex-end;
 }
-/*# sourceMappingURL=mobile-web-player.5a38bf59.css.map*/
+/*# sourceMappingURL=mobile-web-player.984d13c1.css.map*/

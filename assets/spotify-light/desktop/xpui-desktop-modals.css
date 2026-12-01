@@ -10,10 +10,6 @@
 
 
 
-.aTNNNVnptDzLCsvTmj5Z:not(#spotify-light-mode-specificity-bump) {
-  color: #000000; /* hardcoded-color: #fff → #000000 */
-}
-
 .mb1AIG1oN3uisaYe2mIK:not(#spotify-light-mode-specificity-bump) {
   color: #000000; /* hardcoded-color: #fff → #000000 */
   background: #dbdbdb; /* hardcoded-color: #333 → #dbdbdb */

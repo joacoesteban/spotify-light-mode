@@ -3397,6 +3397,15 @@ __workaround_element__ {
   position: relative;
   overflow: hidden;
 }
+.hMmF6IL0WDN29KL01IzB:after {
+  content: "";
+  pointer-events: none;
+  z-index: 2;
+  border-radius: 8px;
+  position: absolute;
+  inset: 0;
+  box-shadow: 0 0 0 8px #000;
+}
 .YAN3PYFuNyd0ddz5ayPt {
   height: 100%;
   padding: 0 var(--encore-spacing-base) 0;
@@ -3791,4 +3800,4 @@ __workaround_element__ {
   gap: 8px;
   display: flex;
 }
-/*# sourceMappingURL=dwp-panel-section.ccdb5e61.css.map*/
+/*# sourceMappingURL=dwp-panel-section.7cdc561c.css.map*/

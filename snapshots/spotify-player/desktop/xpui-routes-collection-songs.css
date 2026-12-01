@@ -409,6 +409,68 @@
   --background-highlight: #d7dbff;
   --background-press: #afb1ff;
 }
+.e48WPFIibH0g9CQJUcNr {
+  grid-template-columns: 1fr;
+  animation: 0.42s lnN35ptbUpSb4FtqLbKr;
+  display: inline-grid;
+}
+.iJlhTk97karN7Ez_ltxc {
+  min-width: 0;
+}
+.vF8OPmP7kNK6qY2NyzkK {
+  --make-playlist-slide-offset: -100%;
+  white-space: nowrap;
+  animation: 0.42s rSZo00czLpGS1_dGobbg;
+}
+.vF8OPmP7kNK6qY2NyzkK:is(
+  :lang(ae),
+  :lang(ar),
+  :lang(arc),
+  :lang(bcc),
+  :lang(bqi),
+  :lang(ckb),
+  :lang(dv),
+  :lang(fa),
+  :lang(glk),
+  :lang(he),
+  :lang(ku),
+  :lang(mzn),
+  :lang(nqo),
+  :lang(pnb),
+  :lang(ps),
+  :lang(sd),
+  :lang(ug),
+  :lang(ur),
+  :lang(yi)
+) {
+  --make-playlist-slide-offset: 100%;
+}
+@keyframes lnN35ptbUpSb4FtqLbKr {
+  0% {
+    grid-template-columns: 0fr;
+    margin-inline-start: calc(-1 * var(--encore-spacing-tighter-2));
+    overflow: hidden;
+  }
+  to {
+    grid-template-columns: 1fr;
+    margin-inline-start: 0;
+    overflow: hidden;
+  }
+}
+@keyframes rSZo00czLpGS1_dGobbg {
+  0% {
+    transform: translateX(var(--make-playlist-slide-offset));
+  }
+  to {
+    transform: translate(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .e48WPFIibH0g9CQJUcNr,
+  .vF8OPmP7kNK6qY2NyzkK {
+    animation: none;
+  }
+}
 .s_ibngdRFHas2k5bDPKQ {
   color: #fff;
   text-align: center;
@@ -1082,4 +1144,4 @@ __workaround_element__ {
 .QO2sjtEUhEdKAtiVPSiN {
   padding-bottom: var(--encore-spacing-base);
 }
-/*# sourceMappingURL=xpui-routes-collection-songs.22682f40.css.map*/
+/*# sourceMappingURL=xpui-routes-collection-songs.2d97925c.css.map*/

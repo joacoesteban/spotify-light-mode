@@ -1255,8 +1255,9 @@
   display: flex;
   position: relative;
 }
-.XGIS5D4aa57H8EUV7w9Z li {
-  width: 25%;
+.XGIS5D4aa57H8EUV7w9Z > * {
+  flex: 1 1 0;
+  min-width: 0;
 }
 .XGIS5D4aa57H8EUV7w9Z:before {
   content: "";
@@ -1350,4 +1351,4 @@
   inset-inline: 8px auto !important;
   transform: none !important;
 }
-/*# sourceMappingURL=xpui-routes-your-library-x.edbeb5d9.css.map*/
+/*# sourceMappingURL=xpui-routes-your-library-x.418c1d03.css.map*/

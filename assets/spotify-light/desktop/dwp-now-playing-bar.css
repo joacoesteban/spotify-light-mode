@@ -85,6 +85,35 @@
   ) */
 }
 
+.ncjaop3O5GNZn3uGccnG:not(#spotify-light-mode-specificity-bump) {
+  background-color: #0000004d; /* hardcoded-color: #ffffff4d → #0000004d */
+}
+
+.LzGC6Cob1XDlvAp_Q6h6:not(#spotify-light-mode-specificity-bump) {
+  --toggle-button-active-color: var(--toggle-button-color, #000000b3); /* custom-property: var(--toggle-button-color, #ffffffb3) → var(--toggle-button-color, #000000b3) */
+  --toggle-button-active-hover-color: var(--toggle-button-hover-color, #000000); /* custom-property: var(--toggle-button-hover-color, #fff) → var(--toggle-button-hover-color, #000000) */
+  --toggle-button-active-pressed-color: var(
+    --toggle-button-pressed-color,
+    #000000b3
+  ); /* custom-property: var(
+    --toggle-button-pressed-color,
+    #ffffffb3
+  ) → var(
+    --toggle-button-pressed-color,
+    #000000b3
+  ) */
+  --toggle-button-active-pressed-hover-color: var(
+    --toggle-button-pressed-color,
+    #000000b3
+  ); /* custom-property: var(
+    --toggle-button-pressed-color,
+    #ffffffb3
+  ) → var(
+    --toggle-button-pressed-color,
+    #000000b3
+  ) */
+}
+
 .EcHuTf6xmwloutl2qGA0 > .f6qznX9ZxqApiZY21CjR:not(#spotify-light-mode-specificity-bump) {
   background: var(--volume-slider-background, #dbdbdb); /* hardcoded-color: var(--volume-slider-background, #333) → var(--volume-slider-background, #dbdbdb) */
 }

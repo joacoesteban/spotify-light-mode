@@ -1,11 +1,8 @@
-.aTNNNVnptDzLCsvTmj5Z {
-  color: #fff;
-  background: 0 0;
-  border: 0;
-}
-.aTNNNVnptDzLCsvTmj5Z:hover,
-.aTNNNVnptDzLCsvTmj5Z:focus {
-  text-decoration: underline;
+.xRtEUkoGo1OvAblw6JNl {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  display: grid;
 }
 .NExUTv02JMO1dyTZ37fO {
   text-align: left;
@@ -145,4 +142,4 @@
 .xJV1ayWH48YQzdiY_twh[data-context-menu-open="true"] {
   text-decoration: underline;
 }
-/*# sourceMappingURL=xpui-desktop-modals.cc8b4376.css.map*/
+/*# sourceMappingURL=xpui-desktop-modals.b904bc1b.css.map*/
