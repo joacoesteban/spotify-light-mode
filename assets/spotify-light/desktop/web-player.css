@@ -1633,6 +1633,17 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
   --end-gradient-color: #ffffff; /* custom-property: black → #ffffff */
 }
 
+.gdyCCAJrdfBKHrSUossZ:not(#spotify-light-mode-specificity-bump) {
+  outline: none; /* forwarded-reset: none */
+}
+
+.gdyCCAJrdfBKHrSUossZ.TVEH5nVPVLMh2GlNaYlq
+  .xRM6SbVoamnqpHRbvhcg
+  > :first-child:not(#spotify-light-mode-specificity-bump) {
+  outline: 2px solid #5d93ef; /* hardcoded-color: 2px solid #5b90ec → 2px solid #5d93ef */
+  box-shadow: 0 0 0 5px #f6f6f6; /* hardcoded-color: 0 0 0 5px #121212 → 0 0 0 5px #f6f6f6 */
+}
+
 .QON1tUd6CsoVu9EULIl_:not(#spotify-light-mode-specificity-bump) {
   background-color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
 }
@@ -2410,6 +2421,33 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
 
 .BKBhMtk7_HSsKiFLJtC_:not(#spotify-light-mode-specificity-bump) {
   outline: var(--panel-gap) solid #ffffff; /* hardcoded-color: var(--panel-gap) solid black → var(--panel-gap) solid #ffffff */
+}
+
+.r17ERjd25OTZTkEkVPpg:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--section-background-base); /* css-var: var(--section-background-base) */
+}
+
+.WxaI1Sh_uy8oc8dmIaUi:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--background-tinted-base); /* css-var: var(--background-tinted-base) */
+}
+
+._pjCboXQpH40H0Y4nq3j:not(#spotify-light-mode-specificity-bump) {
+  background-color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
+}
+
+.MTuimRA_xW0fJdiAD4AT:not(#spotify-light-mode-specificity-bump) {
+  background-color: #0000001a; /* hardcoded-color: #ffffff1a → #0000001a */
+}
+
+.dEX_zJtw31J8lSdErSzg:not(#spotify-light-mode-specificity-bump):after {
+  background-image: linear-gradient(90deg, #ffffff00, #0000001a, #ffffff00); /* hardcoded-color: linear-gradient(90deg, #0000, #ffffff1a, #0000) → linear-gradient(90deg, #ffffff00, #0000001a, #ffffff00) */
+}
+
+.fRY5yQ2x8qauOxSziZ9E:not(#spotify-light-mode-specificity-bump) {
+  --background-tinted-base: #0000001a; /* custom-property: #ffffff1a → #0000001a */
+  --background-tinted-highlight: #00000024; /* custom-property: #ffffff24 → #00000024 */
+  --background-tinted-press: #00000036; /* custom-property: #ffffff36 → #00000036 */
+  --text-base: #000000; /* custom-property: #fff → #000000 */
 }
 
 .uqnrMC9iu_LRdDhIolnA .HbPRV_OiXu0O6Fveork4:not(#spotify-light-mode-specificity-bump) {

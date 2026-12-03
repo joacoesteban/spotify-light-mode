@@ -727,6 +727,7 @@ html[dir="rtl"] .pOpsVh6gpVnbZUA0dtnI {
   height: 12px;
 }
 .ZgpugrSQ4mYTFUFNxSgZ {
+  cursor: pointer;
   background-color: #535353;
   border-radius: 24px;
   width: 42px;
@@ -2693,64 +2694,6 @@ input:disabled ~ .ZgpugrSQ4mYTFUFNxSgZ {
 .gGu8rkkcw6DC3cXH4now.taNdTcWVvX5omsZtsbu6 {
   --npv-view-transition-name-none: none;
 }
-.r17ERjd25OTZTkEkVPpg {
-  background-color: var(--section-background-base);
-  border-radius: var(--section-border-radius);
-  padding: var(--section-padding);
-  z-index: 1;
-}
-.WxaI1Sh_uy8oc8dmIaUi {
-  background-color: var(--background-tinted-base);
-}
-._pjCboXQpH40H0Y4nq3j {
-  background-color: #0000;
-  border-radius: 0;
-  padding: 0;
-}
-.MLw1GgOCRqseX6xvaJwd {
-  flex-direction: column;
-  gap: 16px;
-  display: flex;
-}
-.VSVTEb3mP9bLToPZGXms {
-  gap: 8px;
-}
-.Y1yRS8Junz81IMgfN5Pv {
-  border-radius: 8px;
-}
-.MLw1GgOCRqseX6xvaJwd .Y1yRS8Junz81IMgfN5Pv:not(:first-child) {
-  margin-top: 0;
-}
-.MTuimRA_xW0fJdiAD4AT {
-  background-color: #ffffff1a;
-}
-@keyframes G1h4cSe9itTCsYpvhOrC {
-  0% {
-    transform: translate(-100%);
-  }
-  to {
-    transform: translate(100%);
-  }
-}
-.dEX_zJtw31J8lSdErSzg {
-  position: relative;
-  overflow: hidden;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .dEX_zJtw31J8lSdErSzg:after {
-    content: "";
-    background-image: linear-gradient(90deg, #0000, #ffffff1a, #0000);
-    animation: 2s infinite G1h4cSe9itTCsYpvhOrC;
-    position: absolute;
-    inset: 0;
-  }
-}
-.RjS9kU7WHSApPDU7yZoZ {
-  border-radius: 50%;
-}
-.wyQu2keJFm6qNoj2PBxP {
-  border-radius: 999px;
-}
 .KLXewnuSw4WJ6XUnrSzZ {
   border-radius: var(--section-border-radius);
   overflow: hidden;
@@ -3320,18 +3263,6 @@ __workaround_element__ {
 .vyZQsPzNfUPcKYLK3OjC {
   opacity: 1;
 }
-.uDhGWjZ3xFKKUC5YZnur {
-  box-sizing: border-box;
-  flex-direction: column;
-  gap: 8px;
-  padding: 8px;
-  display: flex;
-}
-.VXsyjbY_FRNe9n07Yz0_ {
-  aspect-ratio: 16/9;
-  border-radius: 4px;
-  width: 100%;
-}
 .YobB51jI5MqFtV09iBY1 {
   flex-direction: column;
   gap: 16px;
@@ -3800,4 +3731,4 @@ __workaround_element__ {
   gap: 8px;
   display: flex;
 }
-/*# sourceMappingURL=dwp-panel-section.7cdc561c.css.map*/
+/*# sourceMappingURL=dwp-panel-section.5eadc820.css.map*/

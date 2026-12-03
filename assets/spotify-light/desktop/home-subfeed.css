@@ -14,6 +14,15 @@
   color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
 }
 
+.ne83ZmAGUCHQ4BqjysF8:not(#spotify-light-mode-specificity-bump) {
+  outline: none; /* forwarded-reset: none */
+}
+
+.ne83ZmAGUCHQ4BqjysF8.dfqvsf7GZINUTWAGBcl1 .Xxm_VR3VyDPYTb6hLFOI > :last-child:not(#spotify-light-mode-specificity-bump) {
+  outline: 2px solid #5d93ef; /* hardcoded-color: 2px solid #5b90ec → 2px solid #5d93ef */
+  box-shadow: 0 0 0 5px #f6f6f6; /* hardcoded-color: 0 0 0 5px #121212 → 0 0 0 5px #f6f6f6 */
+}
+
 .uZw_fW1DcgWWRM_3Ftpr:not(#spotify-light-mode-specificity-bump) {
   color: var(--sort-box-text-color, #000000b3); /* hardcoded-color: var(--sort-box-text-color, #ffffffb3) → var(--sort-box-text-color, #000000b3) */
   background-color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */

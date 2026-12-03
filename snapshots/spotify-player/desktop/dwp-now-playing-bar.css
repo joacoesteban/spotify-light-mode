@@ -610,10 +610,9 @@
   --toggle-button-color: var(--text-subdued);
   --toggle-button-hover-color: var(--text-base);
   --toggle-button-pressed-color: var(--text-subdued);
-  --toggle-button-active-color: var(--text-base);
-  --toggle-button-active-hover-color: var(--text-base);
-  --toggle-button-active-pressed-color: var(--text-subdued);
-  --toggle-button-active-pressed-hover-color: var(--text-subdued);
+  --toggle-button-active-color: var(--text-bright-accent);
+  --toggle-button-active-hover-color: var(--text-bright-accent);
+  --toggle-button-active-pressed-hover-color: var(--text-bright-accent);
   --toggle-button-indicator-color: currentcolor;
   flex: none;
   gap: 4px;
@@ -644,10 +643,12 @@
   margin-right: 0;
 }
 .AdV5g2ASkMnNf0HSbFGh {
-  --toggle-button-active-no-indicator-color: #1db954;
-  --toggle-button-active-no-indicator-hover-color: #1ed760;
-  --toggle-button-active-no-indicator-pressed-color: #1db954;
-  --toggle-button-active-no-indicator-pressed-hover-color: #1db954;
+  --toggle-button-active-no-indicator-color: var(--text-bright-accent);
+  --toggle-button-active-no-indicator-hover-color: var(--text-bright-accent);
+  --toggle-button-active-no-indicator-pressed-color: var(--text-bright-accent);
+  --toggle-button-active-no-indicator-pressed-hover-color: var(
+    --text-bright-accent
+  );
   display: flex;
 }
 .MdpEIIPSdQ14YI4goobR {
@@ -1058,8 +1059,6 @@ __workaround_element__ {
   justify-content: flex-end;
 }
 .gtUxIVrE53YjfVvR7q_A {
-  --text-bright-accent: #fff;
-  --playback-speed-active-color: #fff;
   flex-direction: row;
   gap: 8px;
   width: 100%;
@@ -1359,4 +1358,4 @@ __workaround_element__ {
   opacity: 0;
   transition: opacity 0.3s ease-out 0.5s;
 }
-/*# sourceMappingURL=dwp-now-playing-bar.9522d02c.css.map*/
+/*# sourceMappingURL=dwp-now-playing-bar.3e6baf7f.css.map*/

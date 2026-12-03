@@ -15,7 +15,8 @@
 }
 
 .bkqwYrMXDq9F_DJGSmci:focus-visible > *:not(#spotify-light-mode-specificity-bump) {
-  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
+  outline: 2px solid #5d93ef; /* hardcoded-color: 2px solid #5b90ec → 2px solid #5d93ef */
+  box-shadow: 0 0 0 5px #f6f6f6; /* hardcoded-color: 0 0 0 5px #121212 → 0 0 0 5px #f6f6f6 */
 }
 
 .CXncXO7XfNLIiYsBSkj2:not(#spotify-light-mode-specificity-bump) {

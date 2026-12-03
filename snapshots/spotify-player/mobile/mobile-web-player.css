@@ -12502,6 +12502,55 @@ a:focus {
 .COv7ygAViIyZnerspFZM {
   display: block;
 }
+.ZKVXwtjf7SJP7TEQHVnC {
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+  margin-bottom: 20px;
+  display: flex;
+}
+.hDVUNLSHKJvnYIKLdtvQ,
+.EVdABjAEetSQdflIXcE2,
+.h8NWxXjqWsCpRj42UNgZ p {
+  margin: 0;
+}
+._6aaTCJ7AGlGreUKuItVg {
+  flex-direction: column;
+  gap: 8px;
+  display: flex;
+}
+.EVdABjAEetSQdflIXcE2 {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  overflow: hidden;
+}
+.h8NWxXjqWsCpRj42UNgZ {
+  min-width: 0;
+}
+.ukvUSML2ULnDBoffdfB_ {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.rorCcuYf9QHOB_jLD1oD {
+  text-transform: capitalize;
+}
+.SvNynfRQstXMlPa3tF2I {
+  color: var(--text-subdued);
+  align-self: flex-start;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  display: inline-flex;
+}
+.d3MeMvIQ0zFpt0X_nX0P {
+  align-self: flex-start;
+  padding: 0;
+}
+.ZKVXwtjf7SJP7TEQHVnC [hidden] {
+  display: none;
+}
 .RkHoouM8qMeP8dVAylrM {
   aspect-ratio: 16/9;
   background-color: #333;
@@ -15264,4 +15313,4 @@ a:focus {
   color: #a7a7a7;
   justify-self: flex-end;
 }
-/*# sourceMappingURL=mobile-web-player.984d13c1.css.map*/
+/*# sourceMappingURL=mobile-web-player.b363bac4.css.map*/

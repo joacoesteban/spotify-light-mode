@@ -857,6 +857,11 @@ __workaround_element__ {
 .K5kmZpxDCmwqY5GkuwE2.x104WQVxlPcf8tZPnAQS {
   padding-inline: 40px;
 }
+.LBVUOIxTdClx6IU0psDh {
+  min-width: 0;
+  margin-inline: calc(-1 * var(--encore-spacing-tighter-2));
+  flex: 1;
+}
 .mCgLAXRnFaKxiTf7bFg2 {
   --home-chips-left-mask: var(--home-chips-start-mask, black);
   --home-chips-right-mask: var(--home-chips-end-mask, black);
@@ -887,6 +892,7 @@ __workaround_element__ {
     var(--home-chips-right-mask) calc(100% - 32px),
     var(--home-chips-right-mask) 100%
   );
+  scroll-padding-inline: 72px;
   -webkit-mask-size: 100% 100%;
   mask-size: 100% 100%;
 }
@@ -906,6 +912,7 @@ __workaround_element__ {
   --home-chips-right-mask: var(--home-chips-start-mask, black);
 }
 .ka2rn3DIgumRDdiAUrdT {
+  padding: var(--encore-spacing-tighter-2);
   gap: var(--encore-spacing-tighter-2);
   display: flex;
 }
@@ -926,10 +933,16 @@ __workaround_element__ {
   position: relative;
 }
 .ka2rn3DIgumRDdiAUrdT > * > * {
+  scroll-margin-inline: var(--encore-spacing-tighter-2);
   margin-block: 2px;
 }
+.ka2rn3DIgumRDdiAUrdT > * > :focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid #5b90ec;
+  box-shadow: 0 0 0 5px #121212;
+}
 .GhR1dDmfuzFKz3grUlDR {
-  padding-inline-start: 48px !important;
+  padding-inline-start: var(--secondary-chip-overlap, 48px) !important;
 }
 .GNR8NTsBuCpJYwrJT6nj {
   background: linear-gradient(
@@ -1054,8 +1067,12 @@ button:focus-visible .vFhVwr6hBRtMNHnub8Ny:not(.YKKLHgw4w6W3SlYJZE3c) {
 }
 .eO_0fR8FReFie7vF36Eh {
   z-index: 0;
-  margin-inline-start: -48px;
+  margin-inline-start: calc(-1 * var(--secondary-chip-overlap, 48px));
   position: relative;
+}
+.eO_0fR8FReFie7vF36Eh:has(> :focus-visible) {
+  --secondary-chip-overlap: var(--encore-spacing-tighter-2);
+  z-index: 2;
 }
 .OpDAQWSh6F3Tjo40Y9VS {
   background: #fff3;
@@ -1093,4 +1110,8 @@ button:focus-visible .vFhVwr6hBRtMNHnub8Ny:not(.YKKLHgw4w6W3SlYJZE3c) {
     var(--background-tinted-highlight, #0000001f) 100%
   );
 }
-/*# sourceMappingURL=dwp-home-chips-row.9af07dc5.css.map*/
+.eO_0fR8FReFie7vF36Eh > :focus-visible > .GNR8NTsBuCpJYwrJT6nj {
+  background-image: none;
+  background-color: var(--background-tinted-highlight) !important;
+}
+/*# sourceMappingURL=dwp-home-chips-row.81177eb9.css.map*/

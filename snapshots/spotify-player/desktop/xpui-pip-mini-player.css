@@ -1924,6 +1924,7 @@ html:not(.no-focus-outline)
   height: 12px;
 }
 .ZgpugrSQ4mYTFUFNxSgZ {
+  cursor: pointer;
   background-color: #535353;
   border-radius: 24px;
   width: 42px;
@@ -2161,4 +2162,4 @@ input:disabled ~ .ZgpugrSQ4mYTFUFNxSgZ {
   height: 100%;
   max-height: 100%;
 }
-/*# sourceMappingURL=xpui-pip-mini-player.ebcca6b0.css.map*/
+/*# sourceMappingURL=xpui-pip-mini-player.057049c0.css.map*/

@@ -547,7 +547,8 @@ html[dir="ltr"] .orWtrPE8uZ_3bMXgrDGP {
 }
 .O6vbX1runBt6atwVLlgK[data-focus-visible] .dv77FnuGMjXgQkoSgwCc > * {
   outline-offset: 2px;
-  outline: 5px auto #3673d4;
+  outline: 2px solid #5b90ec;
+  box-shadow: 0 0 0 5px #121212;
 }
 .dv77FnuGMjXgQkoSgwCc {
   cursor: pointer;
@@ -562,7 +563,9 @@ html[dir="ltr"] .orWtrPE8uZ_3bMXgrDGP {
   text-decoration: none;
 }
 .dv77FnuGMjXgQkoSgwCc:focus-visible > * {
-  outline: 5px auto #3673d4;
+  outline-offset: 2px;
+  outline: 2px solid #5b90ec;
+  box-shadow: 0 0 0 5px #121212;
 }
 .dv77FnuGMjXgQkoSgwCc > * {
   margin-block: 0 !important;
@@ -1419,4 +1422,4 @@ html[dir="ltr"] .orWtrPE8uZ_3bMXgrDGP {
 .TgwYca0cA2r9CxgAuouB {
   --content-max-width: 1200px;
 }
-/*# sourceMappingURL=xpui-routes-search.5353a796.css.map*/
+/*# sourceMappingURL=xpui-routes-search.41ab837a.css.map*/

@@ -299,11 +299,6 @@
   color: var(--playback-speed-active-color, var(--text-bright-accent)); /* css-var: var(--playback-speed-active-color, var(--text-bright-accent)) */
 }
 
-.gtUxIVrE53YjfVvR7q_A:not(#spotify-light-mode-specificity-bump) {
-  --text-bright-accent: #000000; /* custom-property: #fff → #000000 */
-  --playback-speed-active-color: #000000; /* custom-property: #fff → #000000 */
-}
-
 .gtUxIVrE53YjfVvR7q_A .MHcuCaIjS4JLGWhggDxP:not(#spotify-light-mode-specificity-bump) {
   color: var(--play-button-icon-color, #ffffff) !important; /* hardcoded-color: var(--play-button-icon-color, #000) → var(--play-button-icon-color, #ffffff) */
 }

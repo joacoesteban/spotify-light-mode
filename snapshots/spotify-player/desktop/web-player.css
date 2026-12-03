@@ -8088,9 +8088,24 @@ body[data-dragging-uri-type] .KkoKagblq35EIplRGT6A {
 .TFA7FeRs2jyTHVzf84cz {
   height: 32px;
 }
+.S6V94pixGDfcwACWOkPQ {
+  margin: calc(-1 * var(--encore-spacing-tighter-2));
+}
 .yejBVg9uqsbYeg5vueob {
+  padding: var(--encore-spacing-tighter-2);
   gap: 8px;
   display: flex;
+}
+.gdyCCAJrdfBKHrSUossZ {
+  scroll-margin-inline: var(--encore-spacing-tighter-2);
+  outline: none;
+}
+.gdyCCAJrdfBKHrSUossZ.TVEH5nVPVLMh2GlNaYlq
+  .xRM6SbVoamnqpHRbvhcg
+  > :first-child {
+  outline-offset: 2px;
+  outline: 2px solid #5b90ec;
+  box-shadow: 0 0 0 5px #121212;
 }
 .WMhYGEsVvSReifpxgmX9 {
   padding-inline: 16px;
@@ -9505,6 +9520,32 @@ body[data-dragging-uri-type] .KkoKagblq35EIplRGT6A {
       );
     }
   }
+}
+.m3ujO5gxU8eUEi_lxKy2 {
+  margin-inline-start: 0;
+}
+.m3ujO5gxU8eUEi_lxKy2 .vfMR7L0BsJUrBMa9uYGx.vfMR7L0BsJUrBMa9uYGx {
+  padding-inline-start: 8px;
+}
+.m3ujO5gxU8eUEi_lxKy2 .ue82E8KdkwMQoJqJ8oq7 {
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(
+      min(100%, clamp(210px, 24cqw, var(--carousel-shelf-element-width))),
+      1fr
+    )
+  );
+  gap: 0;
+  margin-inline: 0;
+  padding-inline: 0;
+  display: grid;
+}
+.m3ujO5gxU8eUEi_lxKy2 .ue82E8KdkwMQoJqJ8oq7 > * {
+  min-width: 0;
+}
+.m3ujO5gxU8eUEi_lxKy2 .YBbeZorpAfIIXsSRHySp {
+  width: 100%;
+  margin-inline: 0;
 }
 .KPeIpfzY9cTjno8H_cKD {
   width: auto;
@@ -11387,6 +11428,87 @@ a[data-context-item-type="ad"] .uwwiIwtX2dHff_COFAk5 ._9dnH_kVhLhyIcNFOL2z {
 [data-transition="right-sidebar-open"] .XPcjknPx9Iz154ZPbxvD {
   view-transition-name: cinema-container-npv;
 }
+.r17ERjd25OTZTkEkVPpg {
+  background-color: var(--section-background-base);
+  border-radius: var(--section-border-radius);
+  padding: var(--section-padding);
+  z-index: 1;
+}
+.WxaI1Sh_uy8oc8dmIaUi {
+  background-color: var(--background-tinted-base);
+}
+._pjCboXQpH40H0Y4nq3j {
+  background-color: #0000;
+  border-radius: 0;
+  padding: 0;
+}
+.MLw1GgOCRqseX6xvaJwd {
+  flex-direction: column;
+  gap: 16px;
+  display: flex;
+}
+.VSVTEb3mP9bLToPZGXms {
+  gap: 8px;
+}
+.Y1yRS8Junz81IMgfN5Pv {
+  border-radius: 8px;
+}
+.MLw1GgOCRqseX6xvaJwd .Y1yRS8Junz81IMgfN5Pv:not(:first-child) {
+  margin-top: 0;
+}
+.MTuimRA_xW0fJdiAD4AT {
+  background-color: #ffffff1a;
+}
+@keyframes G1h4cSe9itTCsYpvhOrC {
+  0% {
+    transform: translate(-100%);
+  }
+  to {
+    transform: translate(100%);
+  }
+}
+.dEX_zJtw31J8lSdErSzg {
+  position: relative;
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dEX_zJtw31J8lSdErSzg:after {
+    content: "";
+    background-image: linear-gradient(90deg, #0000, #ffffff1a, #0000);
+    animation: 2s infinite G1h4cSe9itTCsYpvhOrC;
+    position: absolute;
+    inset: 0;
+  }
+}
+.RjS9kU7WHSApPDU7yZoZ {
+  border-radius: 50%;
+}
+.wyQu2keJFm6qNoj2PBxP {
+  border-radius: 999px;
+}
+.uDhGWjZ3xFKKUC5YZnur {
+  box-sizing: border-box;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  display: flex;
+}
+.VXsyjbY_FRNe9n07Yz0_ {
+  aspect-ratio: 16/9;
+  border-radius: 4px;
+  width: 100%;
+}
+.fRY5yQ2x8qauOxSziZ9E {
+  --background-tinted-base: #ffffff1a;
+  --background-tinted-highlight: #ffffff24;
+  --background-tinted-press: #ffffff36;
+  --text-base: #fff;
+  box-sizing: border-box;
+  width: min(100%, 2240px);
+  margin-inline: auto;
+  padding-block-end: 16px;
+  padding-inline: 40px;
+}
 .oCxjM3LWfeCpeu6aDdPQ {
   z-index: 4;
   align-items: center;
@@ -11586,10 +11708,22 @@ a[data-context-item-type="ad"] .uwwiIwtX2dHff_COFAk5 ._9dnH_kVhLhyIcNFOL2z {
     transition: none;
   }
 }
+.YWaCUPdEnmaFqmH506tm {
+  overscroll-behavior-y: contain;
+  scrollbar-width: none;
+  height: 100%;
+  overflow-y: auto;
+}
+.YWaCUPdEnmaFqmH506tm::-webkit-scrollbar {
+  display: none;
+}
 .tEjj71qf2KKYLe0L0AB1 {
   grid-template-columns: minmax(0, 1fr) auto;
   height: 100%;
   display: grid;
+}
+.aVE7ReC8x4vlAtoJc7bW {
+  height: calc(100% - 80px);
 }
 .OvvG9sz5CscVFVKhzQmx,
 .lFEOPWHQhScTLNMpFzim {
@@ -23384,4 +23518,4 @@ html[lang="ar"] .OJ5cWLDrUtmvvt79mGNM {
     color: var(--text-announcement);
   }
 }
-/*# sourceMappingURL=web-player.482c563a.css.map*/
+/*# sourceMappingURL=web-player.1da11f6a.css.map*/

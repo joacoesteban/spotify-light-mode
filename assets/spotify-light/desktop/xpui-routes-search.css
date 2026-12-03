@@ -116,7 +116,8 @@
 }
 
 .O6vbX1runBt6atwVLlgK[data-focus-visible] .dv77FnuGMjXgQkoSgwCc > *:not(#spotify-light-mode-specificity-bump) {
-  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
+  outline: 2px solid #5d93ef; /* hardcoded-color: 2px solid #5b90ec → 2px solid #5d93ef */
+  box-shadow: 0 0 0 5px #f6f6f6; /* hardcoded-color: 0 0 0 5px #121212 → 0 0 0 5px #f6f6f6 */
 }
 
 .dv77FnuGMjXgQkoSgwCc:focus-visible:not(#spotify-light-mode-specificity-bump) {
@@ -124,7 +125,8 @@
 }
 
 .dv77FnuGMjXgQkoSgwCc:focus-visible > *:not(#spotify-light-mode-specificity-bump) {
-  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
+  outline: 2px solid #5d93ef; /* hardcoded-color: 2px solid #5b90ec → 2px solid #5d93ef */
+  box-shadow: 0 0 0 5px #f6f6f6; /* hardcoded-color: 0 0 0 5px #121212 → 0 0 0 5px #f6f6f6 */
 }
 
 .I36PxxxLLlnAWQRuft9k.Zl6AQBCziW_JqTT4rN7I:hover:not(#spotify-light-mode-specificity-bump), .I36PxxxLLlnAWQRuft9k.Zl6AQBCziW_JqTT4rN7I:focus-within:not(#spotify-light-mode-specificity-bump) {

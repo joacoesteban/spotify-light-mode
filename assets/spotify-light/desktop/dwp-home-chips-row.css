@@ -164,6 +164,11 @@
   --chevrons-button-hover-color: #ffffff2b; /* custom-property: #0000002b → #ffffff2b */
 }
 
+.ka2rn3DIgumRDdiAUrdT > * > :focus-visible:not(#spotify-light-mode-specificity-bump) {
+  outline: 2px solid #5d93ef; /* hardcoded-color: 2px solid #5b90ec → 2px solid #5d93ef */
+  box-shadow: 0 0 0 5px #f6f6f6; /* hardcoded-color: 0 0 0 5px #121212 → 0 0 0 5px #f6f6f6 */
+}
+
 .GNR8NTsBuCpJYwrJT6nj:not(#spotify-light-mode-specificity-bump) {
   background: linear-gradient(
     to right,
@@ -404,4 +409,8 @@ button:focus-visible .vFhVwr6hBRtMNHnub8Ny:not(.YKKLHgw4w6W3SlYJZE3c):not(#spoti
     var(--background-tinted-highlight, #ffffff1f) 48px,
     var(--background-tinted-highlight, #ffffff1f) 100%
   ) */
+}
+
+.eO_0fR8FReFie7vF36Eh > :focus-visible > .GNR8NTsBuCpJYwrJT6nj:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--background-tinted-highlight) !important; /* css-var: var(--background-tinted-highlight) */
 }
