@@ -4,15 +4,15 @@ import _1 from "./desktop/2113.css?inline";
 import _2 from "./desktop/2365.css?inline";
 import _3 from "./desktop/254.css?inline";
 import _4 from "./desktop/3521.css?inline";
-import _5 from "./desktop/5155.css?inline";
-import _6 from "./desktop/5400.css?inline";
-import _7 from "./desktop/556.css?inline";
-import _8 from "./desktop/5835.css?inline";
-import _9 from "./desktop/6617.css?inline";
-import _10 from "./desktop/7879.css?inline";
-import _11 from "./desktop/8159.css?inline";
-import _12 from "./desktop/8603.css?inline";
-import _13 from "./desktop/861.css?inline";
+import _5 from "./desktop/4473.css?inline";
+import _6 from "./desktop/5155.css?inline";
+import _7 from "./desktop/5400.css?inline";
+import _8 from "./desktop/556.css?inline";
+import _9 from "./desktop/5835.css?inline";
+import _10 from "./desktop/6617.css?inline";
+import _11 from "./desktop/7879.css?inline";
+import _12 from "./desktop/8159.css?inline";
+import _13 from "./desktop/8603.css?inline";
 import _14 from "./desktop/9449.css?inline";
 import _15 from "./desktop/9563.css?inline";
 import _16 from "./desktop/browse-v2.css?inline";
@@ -113,15 +113,15 @@ export const lightModeStylesheetOverrides = [
   { sourceFileName: "2365.css", css: _2 },
   { sourceFileName: "254.css", css: _3 },
   { sourceFileName: "3521.css", css: _4 },
-  { sourceFileName: "5155.css", css: _5 },
-  { sourceFileName: "5400.css", css: _6 },
-  { sourceFileName: "556.css", css: _7 },
-  { sourceFileName: "5835.css", css: _8 },
-  { sourceFileName: "6617.css", css: _9 },
-  { sourceFileName: "7879.css", css: _10 },
-  { sourceFileName: "8159.css", css: _11 },
-  { sourceFileName: "8603.css", css: _12 },
-  { sourceFileName: "861.css", css: _13 },
+  { sourceFileName: "4473.css", css: _5 },
+  { sourceFileName: "5155.css", css: _6 },
+  { sourceFileName: "5400.css", css: _7 },
+  { sourceFileName: "556.css", css: _8 },
+  { sourceFileName: "5835.css", css: _9 },
+  { sourceFileName: "6617.css", css: _10 },
+  { sourceFileName: "7879.css", css: _11 },
+  { sourceFileName: "8159.css", css: _12 },
+  { sourceFileName: "8603.css", css: _13 },
   { sourceFileName: "9449.css", css: _14 },
   { sourceFileName: "9563.css", css: _15 },
   { sourceFileName: "browse-v2.css", css: _16 },

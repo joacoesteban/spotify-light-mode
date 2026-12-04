@@ -69,11 +69,6 @@
   background-color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
 }
 
-.__deMPcZuedjJ1xX64m0:not(#spotify-light-mode-specificity-bump) {
-  color: #000000b3; /* hardcoded-color: #ffffffb3 → #000000b3 */
-  border: none; /* forwarded-reset: none */
-}
-
 .zrvI7z4z2RY_ZJM61U2L:not(#spotify-light-mode-specificity-bump) {
   color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
 }

@@ -85,11 +85,11 @@
   ) */
 }
 
-.ncjaop3O5GNZn3uGccnG:not(#spotify-light-mode-specificity-bump) {
+.bZvIXzLpzzgRm3RH9B6M:not(#spotify-light-mode-specificity-bump) {
   background-color: #0000004d; /* hardcoded-color: #ffffff4d → #0000004d */
 }
 
-.LzGC6Cob1XDlvAp_Q6h6:not(#spotify-light-mode-specificity-bump) {
+.CycrxMeiyd5qMBKtpev7:not(#spotify-light-mode-specificity-bump) {
   --toggle-button-active-color: var(--toggle-button-color, #000000b3); /* custom-property: var(--toggle-button-color, #ffffffb3) → var(--toggle-button-color, #000000b3) */
   --toggle-button-active-hover-color: var(--toggle-button-hover-color, #000000); /* custom-property: var(--toggle-button-hover-color, #fff) → var(--toggle-button-hover-color, #000000) */
   --toggle-button-active-pressed-color: var(
@@ -112,14 +112,6 @@
     --toggle-button-pressed-color,
     #000000b3
   ) */
-}
-
-.EcHuTf6xmwloutl2qGA0 > .f6qznX9ZxqApiZY21CjR:not(#spotify-light-mode-specificity-bump) {
-  background: var(--volume-slider-background, #dbdbdb); /* hardcoded-color: var(--volume-slider-background, #333) → var(--volume-slider-background, #dbdbdb) */
-}
-
-.fq4d1fw6GLioH4yoZBv8:not(:disabled, [aria-disabled="true"]):not(#spotify-light-mode-specificity-bump) {
-  color: var(--text-base, #000000); /* hardcoded-color: var(--text-base, #fff) → var(--text-base, #000000) */
 }
 
 .n60EPje6SNEizUVOCyoN:not(#spotify-light-mode-specificity-bump) {
@@ -287,18 +279,10 @@
   color: var(--background-base); /* css-var: var(--background-base) */
 }
 
-.y_hxy3VOpVnHodlL40qI:not(#spotify-light-mode-specificity-bump) {
-  color: var(--text-subdued); /* css-var: var(--text-subdued) */
-}
-
-.y_hxy3VOpVnHodlL40qI:hover:not(#spotify-light-mode-specificity-bump), .y_hxy3VOpVnHodlL40qI:active:not(#spotify-light-mode-specificity-bump) {
-  color: var(--text-base); /* css-var: var(--text-base) */
-}
-
-.y_hxy3VOpVnHodlL40qI.HqXeW1xz1YYOXGFAuggw:not(#spotify-light-mode-specificity-bump) {
-  color: var(--playback-speed-active-color, var(--text-bright-accent)); /* css-var: var(--playback-speed-active-color, var(--text-bright-accent)) */
-}
-
 .gtUxIVrE53YjfVvR7q_A .MHcuCaIjS4JLGWhggDxP:not(#spotify-light-mode-specificity-bump) {
   color: var(--play-button-icon-color, #ffffff) !important; /* hardcoded-color: var(--play-button-icon-color, #000) → var(--play-button-icon-color, #ffffff) */
+}
+
+.aOoAzskV4pMTm8doJo2Y:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--generic-tooltip-background-color); /* css-var: var(--generic-tooltip-background-color) */
 }

@@ -460,34 +460,6 @@ input.SzNQGSiiKAqSOuMD14RR:hover:not(#spotify-light-mode-specificity-bump) {
   color: var(--share-dialog-destination-icon-color, var(--text-base)); /* css-var: var(--share-dialog-destination-icon-color, var(--text-base)) */
 }
 
-.hLzLByCmlnJKS1r46zak a:not(#spotify-light-mode-specificity-bump), .hLzLByCmlnJKS1r46zak button:not(#spotify-light-mode-specificity-bump) {
-  outline: none; /* forwarded-reset: none */
-}
-
-.hLzLByCmlnJKS1r46zak:focus-within:not(#spotify-light-mode-specificity-bump) {
-  outline: 1px dotted #e9e9e9; /* hardcoded-color: 1px dotted #212121 → 1px dotted #e9e9e9 */
-}
-
-.no-focus-outline .hLzLByCmlnJKS1r46zak:focus-within:not(#spotify-light-mode-specificity-bump) {
-  outline: none; /* forwarded-reset: none */
-}
-
-.c7cfA324G09TSXVvGMc1:not(#spotify-light-mode-specificity-bump) {
-  background: #000000; /* hardcoded-color: #fff → #000000 */
-}
-
-.ZgpugrSQ4mYTFUFNxSgZ:not(#spotify-light-mode-specificity-bump) {
-  background-color: #c3c3c3; /* hardcoded-color: #535353 → #c3c3c3 */
-}
-
-input:hover:not([disabled], :active) ~ .ZgpugrSQ4mYTFUFNxSgZ:not(#spotify-light-mode-specificity-bump) {
-  background-color: #7a7a7a; /* hardcoded-color: #b3b3b3 → #7a7a7a */
-}
-
-input:checked ~ .ZgpugrSQ4mYTFUFNxSgZ .c7cfA324G09TSXVvGMc1:not(#spotify-light-mode-specificity-bump) {
-  background-color: #000000; /* hardcoded-color: #fff → #000000 */
-}
-
 .VgAcyePTqm9uzZ3m14ss:not(#spotify-light-mode-specificity-bump) {
   color: #000000; /* hardcoded-color: #fff → #000000 */
   background-color: #e4e4e4; /* hardcoded-color: #282828 → #e4e4e4 */
@@ -825,14 +797,6 @@ a.pxo4kvoArJpVFHxcPeHe:hover:not(#spotify-light-mode-specificity-bump) {
 
 .oAWF2Y1A_DJmd9BhOuCm:not(#spotify-light-mode-specificity-bump) {
   background: linear-gradient(#84848433 0%, #84848400 100%), #e7e7e7; /* hardcoded-color: linear-gradient(#a7a7a733 0%, #a7a7a700 100%), #242424 → linear-gradient(#84848433 0%, #84848400 100%), #e7e7e7 */
-}
-
-.f1WurhFBKxvfAjrgBY9o:not(#spotify-light-mode-specificity-bump) {
-  background-color: var(--background-base); /* css-var: var(--background-base) */
-}
-
-.DfFAmymNZblegdFF0Ox1:not(#spotify-light-mode-specificity-bump) {
-  box-shadow: 0 2px 4px #ffffff4d; /* hardcoded-color: 0 2px 4px #0000004d → 0 2px 4px #ffffff4d */
 }
 
 .PBxpmbDS3_igMDdgXIrH:not(#spotify-light-mode-specificity-bump) {

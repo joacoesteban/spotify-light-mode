@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.fd85c204__mobile-web-player.1b387c46",
+  "snapshotVersion": "spotify-player.web-player.44466927__mobile-web-player.edc91ef8",
   "source": {
-    "fingerprint": "sha256:14621ee35ac381ca3283397359c0fa7de454a31870af5c81bf8f568a2aea96e3",
+    "fingerprint": "sha256:4516767c06a650370e139743831b9bb55dc9b0aa40cf9e8384a02344886f14f4",
     "targets": {
       "desktop": [
         {
@@ -19,8 +19,8 @@
         {
           "fileName": "2365.css",
           "relativePath": "desktop/2365.css",
-          "sha256": "9244f1148d4c2a937e8a8fafb4a784e1ecbae5d2a11cdf0a2f5786dce4703c6b",
-          "byteLength": 13231
+          "sha256": "d471a5626e6179b111e91b82f3bda3eee6854e3098dcf2891dee1079de63bcd9",
+          "byteLength": 12961
         },
         {
           "fileName": "254.css",
@@ -33,6 +33,12 @@
           "relativePath": "desktop/3521.css",
           "sha256": "f306a3eaacbc0bc2f56bc9fe094887ad56a988f46547f50a24bf6cf48d83a527",
           "byteLength": 12119
+        },
+        {
+          "fileName": "4473.css",
+          "relativePath": "desktop/4473.css",
+          "sha256": "3a56a4a76cfebb48780ebafedfccdc0a89937e8c2f95df5307eae10a1bbf8b87",
+          "byteLength": 15828
         },
         {
           "fileName": "5155.css",
@@ -81,12 +87,6 @@
           "relativePath": "desktop/8603.css",
           "sha256": "6634e1552556dd0c3f9f7f28b875ee84bfcc51392e445733862df4fdea0ea898",
           "byteLength": 1931
-        },
-        {
-          "fileName": "861.css",
-          "relativePath": "desktop/861.css",
-          "sha256": "a3215a5eb9bdd95eb00e0bc91160c8a582234ccd6a6930c2c170a98d028774a6",
-          "byteLength": 12244
         },
         {
           "fileName": "9449.css",
@@ -151,8 +151,8 @@
         {
           "fileName": "dwp-now-playing-bar.css",
           "relativePath": "desktop/dwp-now-playing-bar.css",
-          "sha256": "4b71794f4ed109366553b9b027f02ffa35d8fc1c0cface333ecf9a0008d4c7d9",
-          "byteLength": 31066
+          "sha256": "6f5f64a0c4e26d1f73b9689a7105583548916a9f8e6a0c87e28e6e92dce5d49c",
+          "byteLength": 28185
         },
         {
           "fileName": "dwp-offline-empty-state.css",
@@ -169,8 +169,8 @@
         {
           "fileName": "dwp-panel-section.css",
           "relativePath": "desktop/dwp-panel-section.css",
-          "sha256": "fe9c970c540f0aca6bb4405822a123cfa7d6f069af691bd4b25f3ce800560c89",
-          "byteLength": 78471
+          "sha256": "d138cd61d5b4a1d488afa0c9230561c43ca2d172aff7d3913a93778d497b7876",
+          "byteLength": 82711
         },
         {
           "fileName": "dwp-premium-page.css",
@@ -289,14 +289,14 @@
         {
           "fileName": "web-player.css",
           "relativePath": "desktop/web-player.css",
-          "sha256": "8ea8ec33f6bc69ddabbb7d06e8543b61b1a46711c306d00b569a84597a8379c0",
-          "byteLength": 619985
+          "sha256": "8962a425e940b91c3ce7b34342a73fcc189861cc82b505eade870d0413d6a5fc",
+          "byteLength": 628436
         },
         {
           "fileName": "xpui-debug-window-contents.css",
           "relativePath": "desktop/xpui-debug-window-contents.css",
-          "sha256": "ab318588dc0a43e64c12f452e2832d039d072efe02d9ff751bdbd9026c8ab6b7",
-          "byteLength": 36145
+          "sha256": "9e5127f7ae4e117256dfd34a6df673db355cad3c031bf9273d2189aaedbab204",
+          "byteLength": 34233
         },
         {
           "fileName": "xpui-desktop-modals.css",
@@ -307,14 +307,14 @@
         {
           "fileName": "xpui-pip-mini-player.css",
           "relativePath": "desktop/xpui-pip-mini-player.css",
-          "sha256": "a5c6a926ad3afa4b2726147434c44e8cb77c89d2e68dec37a9c9158363809ab6",
-          "byteLength": 51500
+          "sha256": "c0f76ea940a47624338f89064220c78d4241a98d1d841dea52b57a6dfb7884b4",
+          "byteLength": 34024
         },
         {
           "fileName": "xpui-root-dialogs.css",
           "relativePath": "desktop/xpui-root-dialogs.css",
-          "sha256": "94c9fcd4b7f25b5d8eb983427bca6da6c720a6faa0752d68249d1c80b2b4451a",
-          "byteLength": 86855
+          "sha256": "604ed017531896a15d4ec557b7845f0166d465657e323ac20226d5eec6f9ed53",
+          "byteLength": 84609
         },
         {
           "fileName": "xpui-routes-album-prerelease.css",
@@ -493,8 +493,8 @@
         {
           "fileName": "xpui-routes-search.css",
           "relativePath": "desktop/xpui-routes-search.css",
-          "sha256": "e1f50435baacdba202d47569ca1513f32a6c4e93c95e048d195697ca0630f044",
-          "byteLength": 32369
+          "sha256": "bb679425737bef57fac39530ffb026c80445054e6b83d5effd3206752d85f265",
+          "byteLength": 32316
         },
         {
           "fileName": "xpui-routes-see-all-playlist-leavebehinds.css",
@@ -511,8 +511,8 @@
         {
           "fileName": "xpui-routes-show.css",
           "relativePath": "desktop/xpui-routes-show.css",
-          "sha256": "70f7399394e22be97cfa0e20423ee59d330fe0764412dbcb538d82b8b3c095c5",
-          "byteLength": 24491
+          "sha256": "3a22d601fc17e8b03306a814c9bca566cf7404308ac2fb4645a02374109d1239",
+          "byteLength": 22579
         },
         {
           "fileName": "xpui-routes-stage-page.css",
@@ -541,8 +541,8 @@
         {
           "fileName": "xpui-routes-web-settings.css",
           "relativePath": "desktop/xpui-routes-web-settings.css",
-          "sha256": "0e555657b4e4938a1241dff8c64b1b0a4f3c82e5b1320605e2f504b1b759588f",
-          "byteLength": 11129
+          "sha256": "f4273be97e7e7de4dca27350660ed84daa0e6d7b2144b9ff168693659d7f26ac",
+          "byteLength": 9217
         },
         {
           "fileName": "xpui-routes-your-library-x.css",
@@ -616,7 +616,7 @@
     }
   },
   "output": {
-    "fingerprint": "sha256:60ce934c438c43836eff8ac7569d7a3101aaafb294e565be22c8c0789e431a82",
+    "fingerprint": "sha256:76ad747c3e28b894c0ac79d98220bf2b804553a4b363ac16bf39c0a061d6b179",
     "files": [
       {
         "fileName": "1325.css",
@@ -633,8 +633,8 @@
       {
         "fileName": "2365.css",
         "relativePath": "desktop/2365.css",
-        "sha256": "0723f5cd994d14f60e96fa76b1fe84a176e69fb4f9e93789c7516a99ab0ba5c8",
-        "byteLength": 4608
+        "sha256": "4fdfeec652a68e34b1fa1a469949d40cf41d94853d18f2f709114811198c4b21",
+        "byteLength": 4428
       },
       {
         "fileName": "254.css",
@@ -647,6 +647,12 @@
         "relativePath": "desktop/3521.css",
         "sha256": "4c6aad7c849983d1d0a09efa647038b31b744ca6827c819ebb07393abf2cabd5",
         "byteLength": 3427
+      },
+      {
+        "fileName": "4473.css",
+        "relativePath": "desktop/4473.css",
+        "sha256": "d4b418fd0b965f6c3e3fe44b02f37888a3f9f59325f129f0ddaaf3925f91763e",
+        "byteLength": 5090
       },
       {
         "fileName": "5155.css",
@@ -695,12 +701,6 @@
         "relativePath": "desktop/8603.css",
         "sha256": "abf066ed328fdc7aac86371629c7d08d44268b80e552b1eda557f53722dd6de7",
         "byteLength": 775
-      },
-      {
-        "fileName": "861.css",
-        "relativePath": "desktop/861.css",
-        "sha256": "f8c27fddf1bcfcf32862ae679688e539544dcb23409c381d7956b398c1e46a11",
-        "byteLength": 4357
       },
       {
         "fileName": "9449.css",
@@ -765,8 +765,8 @@
       {
         "fileName": "dwp-now-playing-bar.css",
         "relativePath": "desktop/dwp-now-playing-bar.css",
-        "sha256": "0b0729dcfe931c2c71247cb2129d9be50e1c43dd279a85d1f30e29b859989df4",
-        "byteLength": 13419
+        "sha256": "3d2d64c20fba98ebe400722104e41346baaf6f393e743c53ca06e19b4bb2823a",
+        "byteLength": 12550
       },
       {
         "fileName": "dwp-offline-empty-state.css",
@@ -783,8 +783,8 @@
       {
         "fileName": "dwp-panel-section.css",
         "relativePath": "desktop/dwp-panel-section.css",
-        "sha256": "1f9025d385f89deb5454ac703ffe6edd1e327428434e1d89e429a28d340148e8",
-        "byteLength": 22083
+        "sha256": "c118782d471f423408baedf6bc4ad07cfdd792642e312f8dbd5cdccce2a1ee31",
+        "byteLength": 23215
       },
       {
         "fileName": "dwp-premium-page.css",
@@ -903,14 +903,14 @@
       {
         "fileName": "web-player.css",
         "relativePath": "desktop/web-player.css",
-        "sha256": "6f198254112f39e59df33010dcf58e9fc9a797f9177b2ccc2af7b0414bc15db8",
-        "byteLength": 274101
+        "sha256": "5f5a91ae07168d6c0f757cbe9f44a93c7e8265946746bad24a7629a61e6ab177",
+        "byteLength": 277170
       },
       {
         "fileName": "xpui-debug-window-contents.css",
         "relativePath": "desktop/xpui-debug-window-contents.css",
-        "sha256": "21dc888b9ea6a3a5fcd73ce434c4c430a31e803c1566b500be0642202d64b2f2",
-        "byteLength": 18422
+        "sha256": "ba4098714a9cd1ad3e2c895adc5822e8e38230967384f17763a4c912b629b649",
+        "byteLength": 17282
       },
       {
         "fileName": "xpui-desktop-modals.css",
@@ -921,14 +921,14 @@
       {
         "fileName": "xpui-pip-mini-player.css",
         "relativePath": "desktop/xpui-pip-mini-player.css",
-        "sha256": "2cba7a2ef7ae54a8cfeb83ee8b0c48ee6ce75c28b738c57e7e252279a4a671be",
-        "byteLength": 23117
+        "sha256": "9ef638a1d646d915a175a99553fedf658874448806df8104ff774c53699faf35",
+        "byteLength": 17044
       },
       {
         "fileName": "xpui-root-dialogs.css",
         "relativePath": "desktop/xpui-root-dialogs.css",
-        "sha256": "817ee7109f599a5ecfd4d4b14c2b34283a7849ff4694fb5487e0ccab9a9bac42",
-        "byteLength": 36773
+        "sha256": "db79ade3dc055ec2361a3a9c3755b723553934c64af4791cc0cecd991185381e",
+        "byteLength": 35311
       },
       {
         "fileName": "xpui-routes-album-prerelease.css",
@@ -1107,8 +1107,8 @@
       {
         "fileName": "xpui-routes-search.css",
         "relativePath": "desktop/xpui-routes-search.css",
-        "sha256": "a718337af15fac717247c6821f3f9884d3261dbc323dfe0d3021014debef2ed7",
-        "byteLength": 10338
+        "sha256": "58ab3c2db0b873f3405d46ecf19b664cf1392b42249b12fedc70a7180a6a5e40",
+        "byteLength": 10210
       },
       {
         "fileName": "xpui-routes-see-all-playlist-leavebehinds.css",
@@ -1125,8 +1125,8 @@
       {
         "fileName": "xpui-routes-show.css",
         "relativePath": "desktop/xpui-routes-show.css",
-        "sha256": "ee2636d09f907f4ea1be59604c0db56e565b7f098b7006b62ec6e7fb4353460f",
-        "byteLength": 8283
+        "sha256": "a8fba97f108284eb1fa0b3a88e4421d9703e261b97f6a9a2223f03394cfa55bf",
+        "byteLength": 7143
       },
       {
         "fileName": "xpui-routes-stage-page.css",
@@ -1155,8 +1155,8 @@
       {
         "fileName": "xpui-routes-web-settings.css",
         "relativePath": "desktop/xpui-routes-web-settings.css",
-        "sha256": "80b2700981d55fb05af027f0466f3b901233969b64881ff617044be02e09abea",
-        "byteLength": 6501
+        "sha256": "7c4acb1cd3cf91cb7b526becb41cff6f943b042b4b926c315db91a6ee8a231de",
+        "byteLength": 5361
       },
       {
         "fileName": "xpui-routes-your-library-x.css",
