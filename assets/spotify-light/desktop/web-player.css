@@ -2459,6 +2459,35 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
   background-color: #00000024; /* hardcoded-color: #ffffff24 → #00000024 */
 }
 
+.ocKuSZLY2AJ_0oVg2ZuU:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--cinema-control-base, var(--background-tinted-base)); /* css-var: var(--cinema-control-base, var(--background-tinted-base)) */
+}
+
+.ocKuSZLY2AJ_0oVg2ZuU:hover:not(#spotify-light-mode-specificity-bump), .ocKuSZLY2AJ_0oVg2ZuU:focus-visible:not(#spotify-light-mode-specificity-bump), .ocKuSZLY2AJ_0oVg2ZuU.Dogu9XnS3KQyNnT0nDtF:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(
+    --cinema-control-highlight,
+    var(--background-tinted-highlight)
+  ); /* css-var: var(
+    --cinema-control-highlight,
+    var(--background-tinted-highlight)
+  ) */
+}
+
+.ocKuSZLY2AJ_0oVg2ZuU:active:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--cinema-control-press, var(--background-tinted-press)); /* css-var: var(--cinema-control-press, var(--background-tinted-press)) */
+}
+
+.VJsJRIVTUoT_VuYvPyWs:not(#spotify-light-mode-specificity-bump), .J6ZjQmBrfETLclnigKLZ:not(#spotify-light-mode-specificity-bump), .Y5FABOsFN3R9sqHrb4SZ:not(#spotify-light-mode-specificity-bump) {
+  box-shadow: 0 52px 52px -20px #ffffff4d,
+    0 4px 20px #ffffff1a; /* hardcoded-color: 0 52px 52px -20px #0000004d,
+    0 4px 20px #0000001a → 0 52px 52px -20px #ffffff4d,
+    0 4px 20px #ffffff1a */
+}
+
+.VJsJRIVTUoT_VuYvPyWs:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--background-tinted-base); /* css-var: var(--background-tinted-base) */
+}
+
 .__deMPcZuedjJ1xX64m0:not(#spotify-light-mode-specificity-bump) {
   color: #000000b3; /* hardcoded-color: #ffffffb3 → #000000b3 */
   border: none; /* forwarded-reset: none */
@@ -2559,6 +2588,7 @@ input:checked ~ .ZgpugrSQ4mYTFUFNxSgZ .c7cfA324G09TSXVvGMc1:not(#spotify-light-m
 }
 
 .yoaS9L1JP71xc7tqUzHg:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--background-base); /* css-var: var(--background-base) */
   outline: none; /* forwarded-reset: none */
 }
 

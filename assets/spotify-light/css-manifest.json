@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.44466927__mobile-web-player.edc91ef8",
+  "snapshotVersion": "spotify-player.web-player.f0cf2538__mobile-web-player.01a52611",
   "source": {
-    "fingerprint": "sha256:4516767c06a650370e139743831b9bb55dc9b0aa40cf9e8384a02344886f14f4",
+    "fingerprint": "sha256:6063873abdda28b038ad7c49eff171bcd38b91777a845bd777bb93624cdb5e23",
     "targets": {
       "desktop": [
         {
@@ -25,8 +25,8 @@
         {
           "fileName": "254.css",
           "relativePath": "desktop/254.css",
-          "sha256": "78d10f603a4549e42c9a94d2f42b951aceb7ff76e534d43cb851dc1a63ba8e90",
-          "byteLength": 47273
+          "sha256": "51b7e28154eaa41252ab5f7cd6e2f100790bf37e5b63ffeb177a48e56665c7e3",
+          "byteLength": 47477
         },
         {
           "fileName": "3521.css",
@@ -169,8 +169,8 @@
         {
           "fileName": "dwp-panel-section.css",
           "relativePath": "desktop/dwp-panel-section.css",
-          "sha256": "d138cd61d5b4a1d488afa0c9230561c43ca2d172aff7d3913a93778d497b7876",
-          "byteLength": 82711
+          "sha256": "556fe199644e13d174f5eea7bd955f201caf1054f6433a79a53ecdba11bc7ce7",
+          "byteLength": 82551
         },
         {
           "fileName": "dwp-premium-page.css",
@@ -223,8 +223,8 @@
         {
           "fileName": "dwp-watch-feed-view-container.css",
           "relativePath": "desktop/dwp-watch-feed-view-container.css",
-          "sha256": "14e91f148685424cca7dbbab5d8820fdf9ca38bf0f5feee1884c6ddeb72361c3",
-          "byteLength": 13173
+          "sha256": "33bb78663a1c12dd463db788bc29551c4de260f4d77ef916224aadee69d564cd",
+          "byteLength": 13013
         },
         {
           "fileName": "dwp-whats-new-feed.css",
@@ -289,8 +289,8 @@
         {
           "fileName": "web-player.css",
           "relativePath": "desktop/web-player.css",
-          "sha256": "8962a425e940b91c3ce7b34342a73fcc189861cc82b505eade870d0413d6a5fc",
-          "byteLength": 628436
+          "sha256": "994d1634f238b2015ae3c9eba4c6b58fab4f39a1a595fe0ac7c5681281b9fe29",
+          "byteLength": 631803
         },
         {
           "fileName": "xpui-debug-window-contents.css",
@@ -421,8 +421,8 @@
         {
           "fileName": "xpui-routes-episode.css",
           "relativePath": "desktop/xpui-routes-episode.css",
-          "sha256": "2e9c15e005c5e2cb3aafa7976fb77861044c74e7b0d519e999f49c7b0f86a5c3",
-          "byteLength": 14009
+          "sha256": "ca37660bb7c026d7924c95c12d7f5c76653f49146609eff7fbaf4a6bdd56ad7a",
+          "byteLength": 14222
         },
         {
           "fileName": "xpui-routes-label-artists.css",
@@ -457,8 +457,8 @@
         {
           "fileName": "xpui-routes-podcast-chapter.css",
           "relativePath": "desktop/xpui-routes-podcast-chapter.css",
-          "sha256": "10ec651b7e17d28e56c0067dbe3eb77a93f1c3f93aaddb9c8e55ddfe4a9acc30",
-          "byteLength": 12910
+          "sha256": "e970b0e0641cc193f51743b8b962483d703d9a3a466c8670aca67a62fa4a47c2",
+          "byteLength": 13123
         },
         {
           "fileName": "xpui-routes-premium-page.css",
@@ -511,8 +511,8 @@
         {
           "fileName": "xpui-routes-show.css",
           "relativePath": "desktop/xpui-routes-show.css",
-          "sha256": "3a22d601fc17e8b03306a814c9bca566cf7404308ac2fb4645a02374109d1239",
-          "byteLength": 22579
+          "sha256": "cb8892d502e84e1a79e46914393ecb46256323aeb021c2a7d5eaaf9d7b56d5e7",
+          "byteLength": 23124
         },
         {
           "fileName": "xpui-routes-stage-page.css",
@@ -561,8 +561,8 @@
         {
           "fileName": "mobile-web-player.css",
           "relativePath": "mobile/mobile-web-player.css",
-          "sha256": "cfb573d6c0c0af1836f813b1399ca31aabcd7603f8df7aaad65b53f3b9a9e1f2",
-          "byteLength": 398144
+          "sha256": "70e7b63c4af0c90fb8e328a151c2533f6c77a17cc0032d6654969b538ccebeae",
+          "byteLength": 399755
         },
         {
           "fileName": "mwp-artist-page.css",
@@ -589,16 +589,10 @@
           "byteLength": 6939
         },
         {
-          "fileName": "mwp-search-landing.css",
-          "relativePath": "mobile/mwp-search-landing.css",
-          "sha256": "5aa381588a5b076da2c86a6eaa4ec9187775b5f6fb932be222025349b8c596f2",
-          "byteLength": 1266
-        },
-        {
           "fileName": "mwp-search-results.css",
           "relativePath": "mobile/mwp-search-results.css",
-          "sha256": "64e2c1c6ba85bfbd9b415c8f98efc377caa89a945e0f79eadbc101799f78bc7b",
-          "byteLength": 3570
+          "sha256": "a877555c4f722a11aceface35cfde57b3340f386a2f89cae81d4c1d2ab6de08e",
+          "byteLength": 2813
         },
         {
           "fileName": "mwp-section-page.css",
@@ -616,7 +610,7 @@
     }
   },
   "output": {
-    "fingerprint": "sha256:76ad747c3e28b894c0ac79d98220bf2b804553a4b363ac16bf39c0a061d6b179",
+    "fingerprint": "sha256:7f9950a129b9c35fa0b3e4ef4045aeef2de36767777b8e9aeebf2d026c35528a",
     "files": [
       {
         "fileName": "1325.css",
@@ -903,8 +897,8 @@
       {
         "fileName": "web-player.css",
         "relativePath": "desktop/web-player.css",
-        "sha256": "5f5a91ae07168d6c0f757cbe9f44a93c7e8265946746bad24a7629a61e6ab177",
-        "byteLength": 277170
+        "sha256": "09236bc8977ef5fecbeeda35a7751b30bfee3457961652ccf040dcc44d068dad",
+        "byteLength": 278709
       },
       {
         "fileName": "xpui-debug-window-contents.css",
@@ -1125,7 +1119,7 @@
       {
         "fileName": "xpui-routes-show.css",
         "relativePath": "desktop/xpui-routes-show.css",
-        "sha256": "a8fba97f108284eb1fa0b3a88e4421d9703e261b97f6a9a2223f03394cfa55bf",
+        "sha256": "eaa850fb401852c042eb9c16b5fcdb1ec20132e7ffe96462948e57834c8a6e2b",
         "byteLength": 7143
       },
       {
@@ -1173,8 +1167,8 @@
       {
         "fileName": "mobile-web-player.css",
         "relativePath": "mobile/mobile-web-player.css",
-        "sha256": "b6dec61b89f7344799bd7c7fc6601e0bc98ee86e72ea582935d01930d25ece7a",
-        "byteLength": 179071
+        "sha256": "3c1c52262154950df8b3786994b902d4260e058f70003c062a442c843e08a61b",
+        "byteLength": 179434
       },
       {
         "fileName": "mwp-artist-page.css",
@@ -1201,16 +1195,10 @@
         "byteLength": 2913
       },
       {
-        "fileName": "mwp-search-landing.css",
-        "relativePath": "mobile/mwp-search-landing.css",
-        "sha256": "1feb58638d7260fd86b4a77711e6c033480ab44966defe237e31bdfacb56ef88",
-        "byteLength": 533
-      },
-      {
         "fileName": "mwp-search-results.css",
         "relativePath": "mobile/mwp-search-results.css",
-        "sha256": "62bb2495da8617782aef12bb1ae9bfbb97ec981514da69f387ac6ed64c18c256",
-        "byteLength": 1637
+        "sha256": "71b318b12332923daf1ac3718c60e4ece8c1b9e7177f05967473efea903788e5",
+        "byteLength": 1470
       },
       {
         "fileName": "mwp-section-page.css",
