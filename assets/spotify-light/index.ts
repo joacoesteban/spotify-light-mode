@@ -4,11 +4,11 @@ import _1 from "./desktop/2113.css?inline";
 import _2 from "./desktop/2365.css?inline";
 import _3 from "./desktop/254.css?inline";
 import _4 from "./desktop/3521.css?inline";
-import _5 from "./desktop/4473.css?inline";
-import _6 from "./desktop/5155.css?inline";
-import _7 from "./desktop/5400.css?inline";
-import _8 from "./desktop/556.css?inline";
-import _9 from "./desktop/5835.css?inline";
+import _5 from "./desktop/5155.css?inline";
+import _6 from "./desktop/5400.css?inline";
+import _7 from "./desktop/556.css?inline";
+import _8 from "./desktop/5835.css?inline";
+import _9 from "./desktop/6155.css?inline";
 import _10 from "./desktop/6617.css?inline";
 import _11 from "./desktop/7879.css?inline";
 import _12 from "./desktop/8159.css?inline";
@@ -96,9 +96,10 @@ import _93 from "./mobile/mwp-artist-page.css?inline";
 import _94 from "./mobile/mwp-browse-page.css?inline";
 import _95 from "./mobile/mwp-download-page.css?inline";
 import _96 from "./mobile/mwp-home-page.css?inline";
-import _97 from "./mobile/mwp-search-results.css?inline";
-import _98 from "./mobile/mwp-section-page.css?inline";
-import _99 from "./mobile/mwp-user-profile.css?inline";
+import _97 from "./mobile/mwp-search-landing.css?inline";
+import _98 from "./mobile/mwp-search-results.css?inline";
+import _99 from "./mobile/mwp-section-page.css?inline";
+import _100 from "./mobile/mwp-user-profile.css?inline";
 import _staticRules from "./static-rules.css?inline";
 
 export type LightModeStylesheetOverride = {
@@ -112,11 +113,11 @@ export const lightModeStylesheetOverrides = [
   { sourceFileName: "2365.css", css: _2 },
   { sourceFileName: "254.css", css: _3 },
   { sourceFileName: "3521.css", css: _4 },
-  { sourceFileName: "4473.css", css: _5 },
-  { sourceFileName: "5155.css", css: _6 },
-  { sourceFileName: "5400.css", css: _7 },
-  { sourceFileName: "556.css", css: _8 },
-  { sourceFileName: "5835.css", css: _9 },
+  { sourceFileName: "5155.css", css: _5 },
+  { sourceFileName: "5400.css", css: _6 },
+  { sourceFileName: "556.css", css: _7 },
+  { sourceFileName: "5835.css", css: _8 },
+  { sourceFileName: "6155.css", css: _9 },
   { sourceFileName: "6617.css", css: _10 },
   { sourceFileName: "7879.css", css: _11 },
   { sourceFileName: "8159.css", css: _12 },
@@ -204,9 +205,10 @@ export const lightModeStylesheetOverrides = [
   { sourceFileName: "mwp-browse-page.css", css: _94 },
   { sourceFileName: "mwp-download-page.css", css: _95 },
   { sourceFileName: "mwp-home-page.css", css: _96 },
-  { sourceFileName: "mwp-search-results.css", css: _97 },
-  { sourceFileName: "mwp-section-page.css", css: _98 },
-  { sourceFileName: "mwp-user-profile.css", css: _99 },
+  { sourceFileName: "mwp-search-landing.css", css: _97 },
+  { sourceFileName: "mwp-search-results.css", css: _98 },
+  { sourceFileName: "mwp-section-page.css", css: _99 },
+  { sourceFileName: "mwp-user-profile.css", css: _100 },
 ] satisfies readonly LightModeStylesheetOverride[];
 
 const _colorScheme = `:root,
