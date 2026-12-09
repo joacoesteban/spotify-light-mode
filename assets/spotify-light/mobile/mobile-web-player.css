@@ -2968,7 +2968,7 @@ a:not(#spotify-light-mode-specificity-bump) {
 
 .ZQYP06Jt0JvCzAHgMZDw:not(#spotify-light-mode-specificity-bump) {
   background-color: var(--extracted-entity-color, #e4e4e4); /* hardcoded-color: var(--extracted-entity-color, #282828) → var(--extracted-entity-color, #e4e4e4) */
-  box-shadow: 0 4px 60px #ffffff80; /* hardcoded-color: 0 4px 60px #00000080 → 0 4px 60px #ffffff80 */
+  box-shadow: var(--entity-image-box-shadow, 0 4px 60px #ffffff80); /* hardcoded-color: var(--entity-image-box-shadow, 0 4px 60px #00000080) → var(--entity-image-box-shadow, 0 4px 60px #ffffff80) */
 }
 
 .x_nnilfWmWJAaqiuTkdw:not(#spotify-light-mode-specificity-bump) {

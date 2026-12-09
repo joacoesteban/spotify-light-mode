@@ -11568,11 +11568,11 @@ a:focus {
 .ZQYP06Jt0JvCzAHgMZDw {
   z-index: 0;
   background-color: var(--extracted-entity-color, #282828);
+  box-shadow: var(--entity-image-box-shadow, 0 4px 60px #00000080);
   flex-shrink: 0;
   align-items: flex-end;
   display: flex;
   overflow: hidden;
-  box-shadow: 0 4px 60px #00000080;
 }
 .ZQYP06Jt0JvCzAHgMZDw div {
   width: 100%;
@@ -15335,4 +15335,4 @@ a:focus {
   color: #a7a7a7;
   justify-self: flex-end;
 }
-/*# sourceMappingURL=mobile-web-player.bca29db4.css.map*/
+/*# sourceMappingURL=mobile-web-player.28a33b1a.css.map*/

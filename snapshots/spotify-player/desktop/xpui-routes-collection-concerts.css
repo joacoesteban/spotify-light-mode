@@ -1072,6 +1072,23 @@ __workaround_element__ {
   gap: 8px;
   display: flex;
 }
+.qLGr4OUQTG254psFZgfE {
+  align-items: center;
+  gap: 8px;
+  display: inline-flex;
+}
+.Ogk0j7FLwdDtSAMP9U_f {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr));
+  gap: 12px;
+  display: grid;
+}
+.cj6tEq85aRCMxoj2sCf0 {
+  gap: 24px;
+  display: grid;
+}
+.FDN0GAkZ2ZGnlGtHhdyD {
+  min-height: 1px;
+}
 .DDeIeIwOgTY4YVvEj8tK {
   flex-wrap: wrap;
   display: flex;
@@ -1094,4 +1111,4 @@ __workaround_element__ {
   margin-bottom: 24px;
   display: flex;
 }
-/*# sourceMappingURL=xpui-routes-collection-concerts.40e9a9f2.css.map*/
+/*# sourceMappingURL=xpui-routes-collection-concerts.78458652.css.map*/

@@ -2762,6 +2762,13 @@ html[dir="rtl"] .pOpsVh6gpVnbZUA0dtnI {
   gap: 12px;
   display: flex;
 }
+.mVKsXeWSoEWndgo9P8Gg {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  display: inline-flex;
+}
 .t_B_W3ANI2Z6wniPRzD7 {
   cursor: pointer;
   flex-shrink: 0;
@@ -3401,4 +3408,4 @@ __workaround_element__ {
   gap: 8px;
   display: flex;
 }
-/*# sourceMappingURL=dwp-panel-section.678c46e4.css.map*/
+/*# sourceMappingURL=dwp-panel-section.b1a40791.css.map*/
