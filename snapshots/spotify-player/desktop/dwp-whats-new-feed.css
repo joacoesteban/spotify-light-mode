@@ -134,7 +134,7 @@
   box-shadow: 0 0 0 5px #121212;
 }
 .Uu9HLUAqK7QKDzC5o5Vf {
-  z-index: 0;
+  z-index: var(--filter-chips-secondary-z-index, 0);
   margin-inline-start: calc(-1 * var(--secondary-chip-overlap, 48px));
   position: relative;
 }
@@ -549,4 +549,4 @@ __workaround_element__ {
 .hQv8Fk0evvcP_5cT6V9g:hover + .hQv8Fk0evvcP_5cT6V9g > .xMho2KLj4BCFXMPXBaH1 {
   visibility: hidden;
 }
-/*# sourceMappingURL=dwp-whats-new-feed.d7905c1c.css.map*/
+/*# sourceMappingURL=dwp-whats-new-feed.6ac4fd11.css.map*/

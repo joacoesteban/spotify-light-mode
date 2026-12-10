@@ -33,6 +33,10 @@
     var(--background-noise) */
 }
 
+.z3w2CREEYSZuU7Qf0TtN:not(#spotify-light-mode-specificity-bump) {
+  color: #000000b3; /* hardcoded-color: #ffffffb3 → #000000b3 */
+}
+
 .dtiw0OaK6989RIhzPa0d:not(#spotify-light-mode-specificity-bump) {
   background-color: var(--background-base); /* css-var: var(--background-base) */
 }
@@ -65,10 +69,6 @@
   color: #000000; /* hardcoded-color: #fff → #000000 */
   background-color: #ffffffb3; /* hardcoded-color: #000000b3 → #ffffffb3 */
   border: none; /* forwarded-reset: none */
-}
-
-.z3w2CREEYSZuU7Qf0TtN:not(#spotify-light-mode-specificity-bump) {
-  color: #000000b3; /* hardcoded-color: #ffffffb3 → #000000b3 */
 }
 
 .MIBdpFTkmmwGeF5vbFPn:focus-visible:not(#spotify-light-mode-specificity-bump) {

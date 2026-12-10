@@ -187,6 +187,122 @@
   margin-top: 32px;
   margin-bottom: 40px;
 }
+.HbBZp3bdIOiAZgZcd61p {
+  --filter-chips-inline-ring-space: var(--encore-spacing-tighter-2);
+  margin-block: calc(-1 * var(--encore-spacing-tighter-2))
+    calc(
+      var(--filter-chips-margin-block-end, 0px) -
+        var(--encore-spacing-tighter-2)
+    );
+  margin-inline: calc(-1 * var(--filter-chips-inline-ring-space));
+  min-width: 0;
+}
+.emjAPFuCpLOYZueMZlew {
+  padding: var(--encore-spacing-tighter-2);
+  padding-inline: var(--filter-chips-inline-ring-space);
+  gap: var(--encore-spacing-tighter-2);
+  display: flex;
+}
+.wFOelV8TpP8vSBeMl62H:not(:has(.dfqvsf7GZINUTWAGBcl1)) {
+  --filter-chips-clip-start: var(--filter-chips-inline-ring-space);
+  --filter-chips-clip-end: var(--filter-chips-inline-ring-space);
+  clip-path: inset(
+    0 var(--filter-chips-clip-end) 0 var(--filter-chips-clip-start)
+  );
+}
+.wFOelV8TpP8vSBeMl62H:not(:has(.dfqvsf7GZINUTWAGBcl1)):is(
+    :lang(ae),
+    :lang(ar),
+    :lang(arc),
+    :lang(bcc),
+    :lang(bqi),
+    :lang(ckb),
+    :lang(dv),
+    :lang(fa),
+    :lang(glk),
+    :lang(he),
+    :lang(ku),
+    :lang(mzn),
+    :lang(nqo),
+    :lang(pnb),
+    :lang(ps),
+    :lang(sd),
+    :lang(ug),
+    :lang(ur),
+    :lang(yi)
+  ) {
+  clip-path: inset(
+    0 var(--filter-chips-clip-start) 0 var(--filter-chips-clip-end)
+  );
+}
+.zrvI7z4z2RY_ZJM61U2L {
+  color: #0000;
+}
+.mHOmQOUYkoCQuaSk7rSO {
+  transition: opacity 0.5s ease-in-out;
+}
+.V6oSIv3q78ZjLsLmw0zE {
+  cursor: pointer;
+  position: relative;
+}
+.ne83ZmAGUCHQ4BqjysF8 {
+  scroll-margin-inline: var(--filter-chips-inline-ring-space);
+  outline: none;
+}
+.ne83ZmAGUCHQ4BqjysF8.dfqvsf7GZINUTWAGBcl1 .Xxm_VR3VyDPYTb6hLFOI > :last-child {
+  outline-offset: 2px;
+  outline: 2px solid #5b90ec;
+  box-shadow: 0 0 0 5px #121212;
+}
+.Uu9HLUAqK7QKDzC5o5Vf {
+  z-index: var(--filter-chips-secondary-z-index, 0);
+  margin-inline-start: calc(-1 * var(--secondary-chip-overlap, 48px));
+  position: relative;
+}
+.Uu9HLUAqK7QKDzC5o5Vf.dfqvsf7GZINUTWAGBcl1 {
+  --secondary-chip-overlap: var(--encore-spacing-tighter-2);
+  z-index: 2;
+}
+.Uu9HLUAqK7QKDzC5o5Vf .vChlzWKo7_Hd_R1VGPlJ {
+  padding-inline-start: var(--secondary-chip-overlap, 48px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hgyYUm0kNDsaclaklxfi {
+    --filter-chips-inline-ring-space: var(--encore-spacing-base);
+  }
+  .hgyYUm0kNDsaclaklxfi .wFOelV8TpP8vSBeMl62H {
+    transition: clip-path var(--encore-shortest-3) var(--encore-productive);
+  }
+  .hgyYUm0kNDsaclaklxfi
+    .wFOelV8TpP8vSBeMl62H:has(
+      .ne83ZmAGUCHQ4BqjysF8:first-child [role="checkbox"]:hover
+    ) {
+    --filter-chips-clip-start: 0px;
+    transition-duration: var(--encore-shortest-1);
+  }
+  .hgyYUm0kNDsaclaklxfi
+    .wFOelV8TpP8vSBeMl62H:has(
+      .ne83ZmAGUCHQ4BqjysF8:last-child [role="checkbox"]:hover
+    ) {
+    --filter-chips-clip-end: 0px;
+    transition-duration: var(--encore-shortest-1);
+  }
+  .hgyYUm0kNDsaclaklxfi [role="checkbox"] {
+    transition: transform var(--encore-shortest-3) var(--encore-productive);
+  }
+  .hgyYUm0kNDsaclaklxfi
+    :where(.ne83ZmAGUCHQ4BqjysF8:not(:active))
+    [role="checkbox"]:hover:not(:active),
+  .hgyYUm0kNDsaclaklxfi
+    :where(.ne83ZmAGUCHQ4BqjysF8:not(:active))
+    [role="checkbox"]:focus-visible:not(:active),
+  .hgyYUm0kNDsaclaklxfi
+    :where(.ne83ZmAGUCHQ4BqjysF8.dfqvsf7GZINUTWAGBcl1:not(:active))
+    [role="checkbox"]:not(:active) {
+    transform: scale(var(--encore-button-hover-scale));
+    transition-duration: var(--encore-shortest-1);
+  }
+}
 .VjGW_mN3FiG4cFSx8SSQ {
   color: inherit;
   cursor: pointer;
@@ -431,22 +547,8 @@
 .SKwHFti194nxddFZKYGA {
   cursor: pointer;
 }
-.gaE116WiKYZH34RMpM8x {
-  flex: 1;
-}
 .bVpDVJ5L1QHL15TFxXGM {
-  gap: var(--encore-spacing-tighter-2);
   isolation: isolate;
-  flex-direction: row;
-  display: flex;
-}
-.sULMjBmBA_c2g43mJkM9 {
-  z-index: calc(-1 * var(--chip-index));
-  margin-left: -48px;
-}
-.TPN1n03rJmmu5QvQFKE8 .sULMjBmBA_c2g43mJkM9 {
-  margin-left: 0;
-  margin-inline-start: -48px;
 }
 .Szn3f5G6p9CdB0eINkZa {
   margin-inline-start: calc(min(var(--ylx-folder-depth, 0), 5) * 16px);
@@ -1351,4 +1453,4 @@
   inset-inline: 8px auto !important;
   transform: none !important;
 }
-/*# sourceMappingURL=xpui-routes-your-library-x.418c1d03.css.map*/
+/*# sourceMappingURL=xpui-routes-your-library-x.4872dae9.css.map*/

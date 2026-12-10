@@ -86,6 +86,52 @@
   height: 232px;
   position: absolute;
 }
+.Y9AYZr_VsCSVFpejkdp_ {
+  background: var(--background-tinted-base);
+  border-radius: var(--encore-corner-radius-base);
+  overflow-wrap: anywhere;
+  padding: 20px 16px;
+}
+.Aw9P2eXe8dmXfkWGYUn_ {
+  vertical-align: text-bottom;
+  align-items: center;
+  gap: 4px;
+  block-size: 1lh;
+  margin-inline-end: 4px;
+  display: inline-flex;
+}
+.Vu6NxHtl9B4IOcA2g_31 {
+  width: 100%;
+  padding-top: 32px;
+}
+.Vu6NxHtl9B4IOcA2g_31 > :first-child,
+.Vu6NxHtl9B4IOcA2g_31 > .XgBBGPfuAyqydxzUKVJd + * {
+  grid-gap: 24px;
+  padding-top: 16px;
+  display: grid;
+}
+.Vu6NxHtl9B4IOcA2g_31.DqXz0JE6x0dIIRnAkQgE {
+  padding-top: 24px;
+}
+.Vu6NxHtl9B4IOcA2g_31.DqXz0JE6x0dIIRnAkQgE > :first-child,
+.Vu6NxHtl9B4IOcA2g_31.DqXz0JE6x0dIIRnAkQgE > .XgBBGPfuAyqydxzUKVJd + *,
+.Vu6NxHtl9B4IOcA2g_31 > .XgBBGPfuAyqydxzUKVJd {
+  padding-top: 0;
+}
+.Vu6NxHtl9B4IOcA2g_31.DqXz0JE6x0dIIRnAkQgE > .XgBBGPfuAyqydxzUKVJd {
+  margin-bottom: 16px;
+}
+.XlyRzJzcLYMpquV_GGog {
+  --shelf-header-min-height: 0;
+}
+.sjQHyXF_vY0AjZkpgA2R {
+  background: var(--background-base);
+  padding-bottom: var(--encore-spacing-looser-2);
+  isolation: isolate;
+}
+.z3w2CREEYSZuU7Qf0TtN {
+  color: #ffffffb3;
+}
 __workaround_element__ {
   --__workaround_property__: 0;
 }
@@ -313,32 +359,6 @@ __workaround_element__ {
 .spotify__container--is-desktop:not(.fullscreen) .dtiw0OaK6989RIhzPa0d {
   -webkit-app-region: no-drag;
 }
-.Vu6NxHtl9B4IOcA2g_31 {
-  width: 100%;
-  padding-top: 32px;
-}
-.Vu6NxHtl9B4IOcA2g_31 > :first-child {
-  grid-gap: 24px;
-  padding-top: 16px;
-  display: grid;
-}
-.Vu6NxHtl9B4IOcA2g_31.DqXz0JE6x0dIIRnAkQgE {
-  padding-top: 24px;
-}
-.Vu6NxHtl9B4IOcA2g_31.DqXz0JE6x0dIIRnAkQgE > :first-child {
-  padding-top: 0;
-}
-.XlyRzJzcLYMpquV_GGog {
-  --shelf-header-min-height: 0;
-}
-.sjQHyXF_vY0AjZkpgA2R {
-  background: var(--background-base);
-  padding-bottom: var(--encore-spacing-looser-2);
-  isolation: isolate;
-}
-.z3w2CREEYSZuU7Qf0TtN {
-  color: #ffffffb3;
-}
 .JDgKbN1YKIvKEDo54p6Q {
   margin: calc(-1 * var(--encore-spacing-tighter-2));
   padding: var(--encore-spacing-tighter-2);
@@ -537,4 +557,4 @@ html[dir="ltr"] .orWtrPE8uZ_3bMXgrDGP {
   grid-gap: 24px;
   display: grid;
 }
-/*# sourceMappingURL=browse-v2.dc190f7d.css.map*/
+/*# sourceMappingURL=browse-v2.78b84115.css.map*/

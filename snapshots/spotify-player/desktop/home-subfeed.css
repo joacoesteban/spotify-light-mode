@@ -16,9 +16,6 @@
   flex-direction: column;
   display: flex;
 }
-.BN7c5TxzDA6GtIligg0z {
-  padding: 0;
-}
 .EXh9w0VYu2jZMo1JLB0y {
   white-space: nowrap;
   align-items: center;
@@ -138,7 +135,7 @@ ul > .jl66pmCrZTgM3IDa0B5J {
   box-shadow: 0 0 0 5px #121212;
 }
 .Uu9HLUAqK7QKDzC5o5Vf {
-  z-index: 0;
+  z-index: var(--filter-chips-secondary-z-index, 0);
   margin-inline-start: calc(-1 * var(--secondary-chip-overlap, 48px));
   position: relative;
 }
@@ -372,4 +369,4 @@ __workaround_element__ {
   gap: 16px;
   display: flex;
 }
-/*# sourceMappingURL=home-subfeed.1e879181.css.map*/
+/*# sourceMappingURL=home-subfeed.e3583327.css.map*/

@@ -114,7 +114,7 @@
   box-shadow: 0 0 0 5px #121212;
 }
 .Uu9HLUAqK7QKDzC5o5Vf {
-  z-index: 0;
+  z-index: var(--filter-chips-secondary-z-index, 0);
   margin-inline-start: calc(-1 * var(--secondary-chip-overlap, 48px));
   position: relative;
 }
@@ -765,9 +765,6 @@ __workaround_element__ {
   left: 50%;
   transform: translate(-50%, -50%);
 }
-.BN7c5TxzDA6GtIligg0z {
-  padding: 0;
-}
 .EXh9w0VYu2jZMo1JLB0y {
   white-space: nowrap;
   align-items: center;
@@ -918,4 +915,4 @@ html[dir="rtl"] .pOpsVh6gpVnbZUA0dtnI {
 .PhCK21RFrpAwArd1bR4p {
   --filter-chips-margin-block-end: calc(var(--content-spacing) - 8px);
 }
-/*# sourceMappingURL=xpui-routes-collection-episodes.b618bf50.css.map*/
+/*# sourceMappingURL=xpui-routes-collection-episodes.e35f36dc.css.map*/

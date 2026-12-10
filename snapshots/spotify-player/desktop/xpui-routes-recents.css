@@ -75,7 +75,7 @@
   box-shadow: 0 0 0 5px #121212;
 }
 .Uu9HLUAqK7QKDzC5o5Vf {
-  z-index: 0;
+  z-index: var(--filter-chips-secondary-z-index, 0);
   margin-inline-start: calc(-1 * var(--secondary-chip-overlap, 48px));
   position: relative;
 }
@@ -363,4 +363,4 @@ html[dir="rtl"] .pOpsVh6gpVnbZUA0dtnI {
 .Xtc7gC677d_uP3S0IEQl {
   margin-top: var(--encore-spacing-looser-3);
 }
-/*# sourceMappingURL=xpui-routes-recents.9e68350a.css.map*/
+/*# sourceMappingURL=xpui-routes-recents.9a27c095.css.map*/
