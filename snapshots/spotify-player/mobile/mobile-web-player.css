@@ -12538,6 +12538,9 @@ a:focus {
   flex: 1;
   min-width: 0;
 }
+html[dir="rtl"] .Q0W89KIxZ8jQwGEZSzF2 p {
+  text-align: right;
+}
 .DvuFzWTlsN0pRAncGtBO {
   color: inherit;
   text-decoration: none;
@@ -15335,4 +15338,4 @@ a:focus {
   color: #a7a7a7;
   justify-self: flex-end;
 }
-/*# sourceMappingURL=mobile-web-player.28a33b1a.css.map*/
+/*# sourceMappingURL=mobile-web-player.c21a2fe4.css.map*/

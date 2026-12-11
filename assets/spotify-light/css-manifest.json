@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.e5c5bd1d__mobile-web-player.1a501df2",
+  "snapshotVersion": "spotify-player.web-player.630c22ed__mobile-web-player.1a501df2",
   "source": {
-    "fingerprint": "sha256:c7b9b228f11677a78a4b5b14608e4c2be09751e367185355f728f262776446f9",
+    "fingerprint": "sha256:f783173a0fdd413ac10b40692aa19b3a4c7c4c5da7bb21acfe174c88b71540fe",
     "targets": {
       "desktop": [
         {
@@ -295,8 +295,8 @@
         {
           "fileName": "web-player.css",
           "relativePath": "desktop/web-player.css",
-          "sha256": "3468ad3027471e52924b2f87115f41fdcdd84847b0af14ea87568a12d875e7e5",
-          "byteLength": 636805
+          "sha256": "12651898ed505e899aa2f7d7083db91f0319def5cc402c2d421cbe11fe363ea0",
+          "byteLength": 641025
         },
         {
           "fileName": "xpui-debug-window-contents.css",
@@ -567,8 +567,8 @@
         {
           "fileName": "mobile-web-player.css",
           "relativePath": "mobile/mobile-web-player.css",
-          "sha256": "9d507db6ccff3581caedba7d56de2fa250d35f01ed9e956996f8dd85a8ee3cc8",
-          "byteLength": 398580
+          "sha256": "b7b46dc4b67444c180d0e624863fb0c2a2a76e512187a989e9cd5a24a53cda81",
+          "byteLength": 398645
         },
         {
           "fileName": "mwp-artist-page.css",
@@ -622,7 +622,7 @@
     }
   },
   "output": {
-    "fingerprint": "sha256:0c18cc7a1cfbd69609aa29f670a1cd8eb1fb43a07f870b6506ceeb6bbb85c85a",
+    "fingerprint": "sha256:1152eeabbb71670b5c9e2387d27ab347cd387e7a0e1197b944892ae043a0e03d",
     "files": [
       {
         "fileName": "1325.css",
@@ -915,8 +915,8 @@
       {
         "fileName": "web-player.css",
         "relativePath": "desktop/web-player.css",
-        "sha256": "248f42c770b223a4902f0d443c15738c607585c3bede8945e95103918da91ef9",
-        "byteLength": 280817
+        "sha256": "8e868d4e05de3964f465ed8c9bfb37decd4c5cdb49c39aa4951a541054d44420",
+        "byteLength": 283355
       },
       {
         "fileName": "xpui-debug-window-contents.css",
