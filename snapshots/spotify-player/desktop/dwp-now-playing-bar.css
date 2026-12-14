@@ -99,6 +99,9 @@
   --npb-shared-color-transition: background-color
     var(--now-playing-color-transition-duration, 0.6s) ease-in-out;
   --npb-progress-track-transform: scaleY(0.5);
+  --progress-bar-custom-handle-scale: 0.5;
+  --progress-bar-custom-handle-translate-x: -50%;
+  --saber-hilt-scale: 0.5;
   --play-button-icon-color: var(--background-base);
   --progress-bar-chapter-marker-color: var(--background-base);
   --progress-bar-chapter-marker-transition: background-color
@@ -119,6 +122,8 @@
     .MbidQHvqf122sYtmWWJZ input[type="range"]:enabled
   ) {
   --npb-progress-track-transform: scaleY(1);
+  --progress-bar-custom-handle-scale: 0.8;
+  --saber-hilt-scale: 1;
 }
 .XLayAGgrqTrpVFc_E1ZX:has(.nW7aUBlgsD_VaBbzGuKa) {
   background-color: #0000;
@@ -193,8 +198,10 @@
     --progress-bar-track-transition-easing: cubic-bezier(0.4, 0, 0.6, 1);
   }
 }
-.MbidQHvqf122sYtmWWJZ:focus-within {
+.MbidQHvqf122sYtmWWJZ:has(:focus-visible) {
   --progress-bar-track-transform: scaleY(1);
+  --progress-bar-custom-handle-scale: 0.8;
+  --saber-hilt-scale: 1;
   --progress-bar-track-transition-duration: 0s;
 }
 .aMOiZ6s9f1VmnluxGzeR {
@@ -476,9 +483,12 @@
   position: absolute;
 }
 .EcHuTf6xmwloutl2qGA0 > .f6qznX9ZxqApiZY21CjR.BbvskFurY2ErUOMerplg {
+  --end-extension: var(--volume-slider-end-extension, 0px);
+  width: calc(var(--slider-width) + 2 * var(--end-extension));
+  padding-inline: calc(8px + var(--end-extension));
   transform-origin: 0;
-  bottom: 20px;
   left: 16px;
+  bottom: calc(20px - var(--end-extension));
   transform: rotate(-90deg);
 }
 .uMGe8wIVWS5qYBJKu65X > .f6qznX9ZxqApiZY21CjR.BbvskFurY2ErUOMerplg {
@@ -667,6 +677,7 @@
   color: var(--text-subdued) !important;
 }
 .fgfjb2xBe1NOlIDqU0R7 .cIju5NuqJbJYWCA1y_N8 {
+  --volume-slider-end-extension: 4px;
   flex: none;
   margin-right: 0;
 }
@@ -1421,4 +1432,4 @@ __workaround_element__ {
   opacity: 0;
   transition: opacity 0.3s ease-out 0.5s;
 }
-/*# sourceMappingURL=dwp-now-playing-bar.22b9c8c3.css.map*/
+/*# sourceMappingURL=dwp-now-playing-bar.57ddcd01.css.map*/

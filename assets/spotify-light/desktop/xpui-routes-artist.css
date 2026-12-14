@@ -29,17 +29,18 @@
   background-color: #0000001a; /* hardcoded-color: #ffffff1a → #0000001a */
 }
 
-.uZw_fW1DcgWWRM_3Ftpr:not(#spotify-light-mode-specificity-bump) {
-  color: var(--sort-box-text-color, #000000b3); /* hardcoded-color: var(--sort-box-text-color, #ffffffb3) → var(--sort-box-text-color, #000000b3) */
-  background-color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
+.NMKqUNqpEeq4rbc5sIAQ:not(#spotify-light-mode-specificity-bump) {
+  color: #000000b3; /* hardcoded-color: #ffffffb3 → #000000b3 */
 }
 
-.uZw_fW1DcgWWRM_3Ftpr:focus:not(#spotify-light-mode-specificity-bump), .uZw_fW1DcgWWRM_3Ftpr:hover:not(#spotify-light-mode-specificity-bump) {
+.NMKqUNqpEeq4rbc5sIAQ:hover:not(#spotify-light-mode-specificity-bump) {
   color: #000000; /* hardcoded-color: #fff → #000000 */
 }
 
-.xALLBixmNzk5pixrPn_G:not(#spotify-light-mode-specificity-bump) {
-  background-color: #0000001a; /* hardcoded-color: #ffffff1a → #0000001a */
+.h5ON2tYphq8O7OBjl1KK
+  > ._KWrVsLzOrskCRdBu1Jb
+  + :not(.v64MFV_lBh1C0Xrpueht, [data-invisible]):not(#spotify-light-mode-specificity-bump):before {
+  color: var(--text-subdued); /* css-var: var(--text-subdued) */
 }
 
 ._NhY36U5eKOGssF3zRvc:not(#spotify-light-mode-specificity-bump) {

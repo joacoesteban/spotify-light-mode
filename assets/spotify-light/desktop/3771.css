@@ -48,6 +48,11 @@
   background-color: #00000012; /* hardcoded-color: #ffffff12 → #00000012 */
 }
 
+.YT2zcmTtu_bvEwBGn0h0:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--background-elevated-base); /* css-var: var(--background-elevated-base) */
+  color: var(--text-base); /* css-var: var(--text-base) */
+}
+
 .ba7pSIQ0aWp6dUXmRHTI:not(#spotify-light-mode-specificity-bump) {
   color: var(--text-subdued, #848484); /* hardcoded-color: var(--text-subdued, #a7a7a7) → var(--text-subdued, #848484) */
 }

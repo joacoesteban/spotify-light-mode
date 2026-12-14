@@ -74,6 +74,29 @@
     --dither: var(--background-noise);
   }
 }
+@supports (color: color-mix(in oklch, red, blue)) and
+  (color: oklch(from red l c h/0.5)) {
+  .rRzDzkFoPB1jsHaUjsDT[data-seamless-gradient] {
+    background-image:
+      linear-gradient(
+        to bottom in oklch,
+        var(--color-from),
+        color-mix(in oklch, var(--color-from) 85.7239%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 72.4142%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 60.0922%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 48.7823%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 38.5121%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 29.3144%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 21.2278%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 14.3002%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 8.59332%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 4.19201%, var(--color-to)),
+        color-mix(in oklch, var(--color-from) 1.22886%, var(--color-to)),
+        var(--color-to)
+      ),
+      var(--dither);
+  }
+}
 .rRzDzkFoPB1jsHaUjsDT.Fj5xumb4tiTcyUh03DOj {
   opacity: 0;
 }
@@ -634,4 +657,4 @@ __workaround_element__ {
 .DWtz0t1x8bDvAdU2kyVg {
   margin-top: 16px;
 }
-/*# sourceMappingURL=xpui-routes-venues.70920231.css.map*/
+/*# sourceMappingURL=xpui-routes-venues.9e3b86a7.css.map*/

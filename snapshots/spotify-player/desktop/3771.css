@@ -234,6 +234,10 @@ __workaround_element__ {
   padding: 24px;
   display: flex;
 }
+.YT2zcmTtu_bvEwBGn0h0 {
+  background-color: var(--background-elevated-base);
+  color: var(--text-base);
+}
 ._8jtQWWWfZWTHMLlQCuy {
   flex-direction: column;
   gap: 4px;
@@ -275,6 +279,13 @@ __workaround_element__ {
   gap: 8px;
   margin-top: 8px;
   display: flex;
+}
+.swunut6JOqi6Zx055NuR {
+  color: inherit;
+}
+.swunut6JOqi6Zx055NuR .cAORAaAfCFzGiOFaRjYg {
+  color: inherit;
+  text-decoration: underline;
 }
 .ba7pSIQ0aWp6dUXmRHTI {
   color: var(--text-subdued, #a7a7a7);
@@ -867,4 +878,4 @@ __workaround_element__ {
   bottom: 0;
   box-shadow: 0 2px 4px #0003;
 }
-/*# sourceMappingURL=3771.71777e26.css.map*/
+/*# sourceMappingURL=3771.a2d572b5.css.map*/

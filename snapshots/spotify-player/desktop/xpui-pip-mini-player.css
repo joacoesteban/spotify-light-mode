@@ -1260,9 +1260,12 @@ html:not(.no-focus-outline)
   position: absolute;
 }
 .EcHuTf6xmwloutl2qGA0 > .f6qznX9ZxqApiZY21CjR.BbvskFurY2ErUOMerplg {
+  --end-extension: var(--volume-slider-end-extension, 0px);
+  width: calc(var(--slider-width) + 2 * var(--end-extension));
+  padding-inline: calc(8px + var(--end-extension));
   transform-origin: 0;
-  bottom: 20px;
   left: 16px;
+  bottom: calc(20px - var(--end-extension));
   transform: rotate(-90deg);
 }
 .uMGe8wIVWS5qYBJKu65X > .f6qznX9ZxqApiZY21CjR.BbvskFurY2ErUOMerplg {
@@ -1618,4 +1621,4 @@ html:not(.no-focus-outline)
   height: 100%;
   max-height: 100%;
 }
-/*# sourceMappingURL=xpui-pip-mini-player.5a52fd70.css.map*/
+/*# sourceMappingURL=xpui-pip-mini-player.a6da8ac9.css.map*/

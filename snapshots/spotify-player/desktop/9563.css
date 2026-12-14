@@ -69,6 +69,113 @@
     --dither: var(--background-noise);
   }
 }
+@supports (color: color-mix(in oklch, red, blue)) and
+  (color: oklch(from red l c h/0.5)) {
+  .A0hGajCN2_Y1J_AjxSJh[data-seamless-gradient] {
+    background-image:
+      linear-gradient(
+        to bottom in oklch,
+        var(--color-from),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 98.0324%,
+              var(--background-base)
+            )
+            l c h/.913603
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 92.5926%,
+              var(--background-base)
+            )
+            l c h/.830623
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 84.375%,
+              var(--background-base)
+            )
+            l c h/.751103
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 74.0741%,
+              var(--background-base)
+            )
+            l c h/.675087
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 62.3843%,
+              var(--background-base)
+            )
+            l c h/.602624
+        ),
+        oklch(
+          from
+            color-mix(in oklch, var(--color-from) 50%, var(--background-base)) l
+            c h/.533768
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 37.6157%,
+              var(--background-base)
+            )
+            l c h/.468576
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 25.9259%,
+              var(--background-base)
+            )
+            l c h/.407109
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 15.625%,
+              var(--background-base)
+            )
+            l c h/.349438
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 7.40741%,
+              var(--background-base)
+            )
+            l c h/.295637
+        ),
+        oklch(
+          from
+            color-mix(
+              in oklch,
+              var(--color-from) 1.96759%,
+              var(--background-base)
+            )
+            l c h/.245793
+        ),
+        var(--color-to)
+      ),
+      var(--dither);
+  }
+}
 .N6W22Ky7W6I93tr3vrqE {
   width: 100%;
   height: 100%;
@@ -850,4 +957,4 @@ __workaround_element__ {
   animation-duration: var(--encore-short-4);
   animation-timing-function: var(--encore-expressive-decelerate);
 }
-/*# sourceMappingURL=9563.f4e857fc.css.map*/
+/*# sourceMappingURL=9563.6b3dcd12.css.map*/
