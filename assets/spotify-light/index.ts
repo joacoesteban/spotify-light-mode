@@ -4,13 +4,13 @@ import _1 from "./desktop/1843.css?inline";
 import _2 from "./desktop/2018.css?inline";
 import _3 from "./desktop/254.css?inline";
 import _4 from "./desktop/3521.css?inline";
-import _5 from "./desktop/3771.css?inline";
-import _6 from "./desktop/4610.css?inline";
-import _7 from "./desktop/4680.css?inline";
-import _8 from "./desktop/5400.css?inline";
-import _9 from "./desktop/556.css?inline";
-import _10 from "./desktop/5835.css?inline";
-import _11 from "./desktop/6617.css?inline";
+import _5 from "./desktop/4610.css?inline";
+import _6 from "./desktop/5400.css?inline";
+import _7 from "./desktop/556.css?inline";
+import _8 from "./desktop/5835.css?inline";
+import _9 from "./desktop/6014.css?inline";
+import _10 from "./desktop/6617.css?inline";
+import _11 from "./desktop/7013.css?inline";
 import _12 from "./desktop/7180.css?inline";
 import _13 from "./desktop/7738.css?inline";
 import _14 from "./desktop/8603.css?inline";
@@ -114,13 +114,13 @@ export const lightModeStylesheetOverrides = [
   { sourceFileName: "2018.css", css: _2 },
   { sourceFileName: "254.css", css: _3 },
   { sourceFileName: "3521.css", css: _4 },
-  { sourceFileName: "3771.css", css: _5 },
-  { sourceFileName: "4610.css", css: _6 },
-  { sourceFileName: "4680.css", css: _7 },
-  { sourceFileName: "5400.css", css: _8 },
-  { sourceFileName: "556.css", css: _9 },
-  { sourceFileName: "5835.css", css: _10 },
-  { sourceFileName: "6617.css", css: _11 },
+  { sourceFileName: "4610.css", css: _5 },
+  { sourceFileName: "5400.css", css: _6 },
+  { sourceFileName: "556.css", css: _7 },
+  { sourceFileName: "5835.css", css: _8 },
+  { sourceFileName: "6014.css", css: _9 },
+  { sourceFileName: "6617.css", css: _10 },
+  { sourceFileName: "7013.css", css: _11 },
   { sourceFileName: "7180.css", css: _12 },
   { sourceFileName: "7738.css", css: _13 },
   { sourceFileName: "8603.css", css: _14 },
