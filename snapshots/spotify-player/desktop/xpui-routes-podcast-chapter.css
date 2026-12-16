@@ -262,28 +262,6 @@
   ) {
   transform: translate(8px);
 }
-.NElZwNKuuC00nVBziHYD {
-  margin: 16px 0;
-}
-.zPf6FcMBUU3dL1_qrPhX > .onNnKPeboBIVLtU6SaSk {
-  margin: 16px 0;
-  padding-left: 24px;
-}
-.onNnKPeboBIVLtU6SaSk .onNnKPeboBIVLtU6SaSk {
-  margin: 0 0 0 16px;
-}
-ol > .jl66pmCrZTgM3IDa0B5J {
-  list-style: decimal;
-}
-ul > .jl66pmCrZTgM3IDa0B5J {
-  list-style: outside;
-}
-.BzjOVvNJIcsaA8uJPZQe {
-  margin: 0;
-}
-.BzjOVvNJIcsaA8uJPZQe:not(:last-child) {
-  margin-block-end: 16px;
-}
 .iPcmOf9A0hVYb9qu72Jg {
   text-align: center;
   color: #fff;
@@ -616,4 +594,4 @@ __workaround_element__ {
   position: absolute;
   inset-inline-end: 100%;
 }
-/*# sourceMappingURL=xpui-routes-podcast-chapter.a944bcaa.css.map*/
+/*# sourceMappingURL=xpui-routes-podcast-chapter.097361e7.css.map*/

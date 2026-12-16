@@ -165,6 +165,10 @@ html:not(.no-focus-outline) main.main-view-container:focus:not(#spotify-light-mo
   background-color: #ffffff; /* hardcoded-color: #000 → #ffffff */
 }
 
+.IyrpqDJ3yBip7stMLv0I:not(#spotify-light-mode-specificity-bump) {
+  background: linear-gradient(#ffffff00 8px, #ffffff 8px); /* hardcoded-color: linear-gradient(#0000 8px, #000 8px) → linear-gradient(#ffffff00 8px, #ffffff 8px) */
+}
+
 .cWIL0YsDb2DXqelvbzDP.Aad2r59bUbRR3OyslBHp:not(#spotify-light-mode-specificity-bump):after {
   background: #69aaff; /* hardcoded-color: #2e77d0 → #69aaff */
   box-shadow: 0 0 0 1px #ffffff; /* hardcoded-color: 0 0 0 1px #000 → 0 0 0 1px #ffffff */
@@ -2137,10 +2141,19 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
 }
 
 .ZLr3XMwH2DDfY_kxfvSN:not(#spotify-light-mode-specificity-bump) {
-  box-shadow: 0 52px 52px -20px #ffffff4d,
-    0 4px 20px #ffffff1a; /* hardcoded-color: 0 52px 52px -20px #0000004d,
-    0 4px 20px #0000001a → 0 52px 52px -20px #ffffff4d,
-    0 4px 20px #ffffff1a */
+  box-shadow: var(
+    --tiltable-artwork-shadow,
+    0 52px 52px -20px #ffffff4d,
+    0 4px 20px #ffffff1a
+  ); /* hardcoded-color: var(
+    --tiltable-artwork-shadow,
+    0 52px 52px -20px #0000004d,
+    0 4px 20px #0000001a
+  ) → var(
+    --tiltable-artwork-shadow,
+    0 52px 52px -20px #ffffff4d,
+    0 4px 20px #ffffff1a
+  ) */
 }
 
 .N1MJGO3DCEr35OsCzBJQ:not(#spotify-light-mode-specificity-bump) {
@@ -2439,33 +2452,19 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
   outline: var(--panel-gap) solid #ffffff; /* hardcoded-color: var(--panel-gap) solid black → var(--panel-gap) solid #ffffff */
 }
 
-.cZRLycZ6hRaiDFQdipOR .MSBG9kJ6yMHLBCSUXrjS:hover:not(#spotify-light-mode-specificity-bump), .cZRLycZ6hRaiDFQdipOR .MSBG9kJ6yMHLBCSUXrjS:focus-within:not(#spotify-light-mode-specificity-bump), .cZRLycZ6hRaiDFQdipOR .MSBG9kJ6yMHLBCSUXrjS:active:not(#spotify-light-mode-specificity-bump) {
-  background-color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
+.HYeukz50skSa6huXMaXm:focus-visible:not(#spotify-light-mode-specificity-bump) {
+  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
 }
 
-.cZRLycZ6hRaiDFQdipOR .F5JAhDNFCmT9rYSjkAsk:not(#spotify-light-mode-specificity-bump) {
-  color: var(--text-subdued); /* css-var: var(--text-subdued) */
+.QUmAYrfB4Zko3Qc3X9uo:focus-visible:not(#spotify-light-mode-specificity-bump) {
+  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
 }
 
-.CM5osugrpwX6_sIZJQSL:not(#spotify-light-mode-specificity-bump) {
-  --cinema-card-background: transparent; /* forwarded-reset: transparent */
-  --cinema-details-artwork-shadow: 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d; /* custom-property: 0 2px 4px #0000002e, 0 4px 12px #0000003d → 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d */
+.e41LLq58YEPssgizncEh:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--section-background-base); /* css-var: var(--section-background-base) */
 }
 
-.CM5osugrpwX6_sIZJQSL .encore-dark-theme:not(#spotify-light-mode-specificity-bump) {
-  --text-subdued: var(--cinema-details-text-subdued, #7a7a7a); /* custom-property: var(--cinema-details-text-subdued, #b3b3b3) → var(--cinema-details-text-subdued, #7a7a7a) */
-  --essential-subdued: var(--cinema-details-text-subdued, #7a7a7a); /* custom-property: var(--cinema-details-text-subdued, #b3b3b3) → var(--cinema-details-text-subdued, #7a7a7a) */
-}
-
-.axGxn9cHCk9uetbLW81p > :has(> :not(:empty)) ~ :has(> :not(:empty)) > *:not(#spotify-light-mode-specificity-bump) {
-  border-top: 1px solid #0000001a; /* hardcoded-color: 1px solid #ffffff1a → 1px solid #0000001a */
-}
-
-.O3KEs7PQQ2T7fxygo06M.O3KEs7PQQ2T7fxygo06M:not(#spotify-light-mode-specificity-bump) {
-  box-shadow: 0 4px 12px #ffffff4d; /* hardcoded-color: 0 4px 12px #0000004d → 0 4px 12px #ffffff4d */
-}
-
-.r17ERjd25OTZTkEkVPpg:not(#spotify-light-mode-specificity-bump) {
+.vMBnf9gWft4BhCKeJTwr:not(#spotify-light-mode-specificity-bump), .r17ERjd25OTZTkEkVPpg:not(#spotify-light-mode-specificity-bump) {
   background-color: var(--section-background-base); /* css-var: var(--section-background-base) */
 }
 
@@ -2483,6 +2482,204 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
 
 .dEX_zJtw31J8lSdErSzg:not(#spotify-light-mode-specificity-bump):after {
   background-image: linear-gradient(90deg, #ffffff00, #0000001a, #ffffff00); /* hardcoded-color: linear-gradient(90deg, #0000, #ffffff1a, #0000) → linear-gradient(90deg, #ffffff00, #0000001a, #ffffff00) */
+}
+
+.Vev32fPMmQVxBAYngnhL .z3xlEHreseWne_I5vNHz:not(#spotify-light-mode-specificity-bump) {
+  -webkit-mask-image: linear-gradient(
+      to bottom,
+      #ffffff 0%,
+      #ffffff 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #ffffff calc(75% - 40px),
+      transparent 80%
+    ); /* hardcoded-color: linear-gradient(
+      to bottom,
+      #000 0%,
+      #000 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #000 calc(75% - 40px),
+      transparent 80%
+    ) → linear-gradient(
+      to bottom,
+      #ffffff 0%,
+      #ffffff 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #ffffff calc(75% - 40px),
+      transparent 80%
+    ) */
+  -webkit-mask-image: linear-gradient(
+      to bottom,
+      #ffffff 0%,
+      #ffffff 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #ffffff calc(75% - 40px),
+      transparent 80%
+    ); /* hardcoded-color: linear-gradient(
+      to bottom,
+      #000 0%,
+      #000 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #000 calc(75% - 40px),
+      transparent 80%
+    ) → linear-gradient(
+      to bottom,
+      #ffffff 0%,
+      #ffffff 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #ffffff calc(75% - 40px),
+      transparent 80%
+    ) */
+  mask-image: linear-gradient(
+      to bottom,
+      #ffffff 0%,
+      #ffffff 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #ffffff calc(75% - 40px),
+      transparent 80%
+    ); /* hardcoded-color: linear-gradient(
+      to bottom,
+      #000 0%,
+      #000 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #000 calc(75% - 40px),
+      transparent 80%
+    ) → linear-gradient(
+      to bottom,
+      #ffffff 0%,
+      #ffffff 75%,
+      transparent 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      to var(--inline-end-side),
+      #ffffff calc(75% - 40px),
+      transparent 80%
+    ) */
+}
+
+.maO0qvdbrzFBbe0Y1nza:not(#spotify-light-mode-specificity-bump) {
+  -webkit-mask-image: linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #ffffff 12px
+  ); /* hardcoded-color: linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #000 12px
+  ) → linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #ffffff 12px
+  ) */
+  -webkit-mask-image: linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #ffffff 12px
+  ); /* hardcoded-color: linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #000 12px
+  ) → linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #ffffff 12px
+  ) */
+  mask-image: linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #ffffff 12px
+  ); /* hardcoded-color: linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #000 12px
+  ) → linear-gradient(
+    to var(--inline-end-side),
+    transparent 0,
+    #ffffff 12px
+  ) */
+}
+
+.r3z60eVkWaXbiJEGDE4S:not(#spotify-light-mode-specificity-bump) {
+  --text-base: #000000; /* custom-property: #fff → #000000 */
+  --text-subdued: #7a7a7a; /* custom-property: #b3b3b3 → #7a7a7a */
+  --essential-base: #000000; /* custom-property: #fff → #000000 */
+  color: #000000; /* hardcoded-color: #fff → #000000 */
+  background-color: #f6f6f6; /* hardcoded-color: #121212 → #f6f6f6 */
+}
+
+.r3z60eVkWaXbiJEGDE4S [href]:not(#spotify-light-mode-specificity-bump) {
+  color: #000000; /* hardcoded-color: #fff → #000000 */
+}
+
+.tws6f2TgFAcxlPHB761W:not(#spotify-light-mode-specificity-bump) {
+  border-bottom: var(--encore-border-width-hairline) solid #0000001a; /* hardcoded-color: var(--encore-border-width-hairline) solid #ffffff1a → var(--encore-border-width-hairline) solid #0000001a */
+}
+
+.Rrz3NMWvUFwvAdnkcid6:not(#spotify-light-mode-specificity-bump) {
+  background-color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
+}
+
+.Rrz3NMWvUFwvAdnkcid6:hover:not(#spotify-light-mode-specificity-bump) {
+  background-color: #0000001a; /* hardcoded-color: #ffffff1a → #0000001a */
+}
+
+.Gc_dhxcPYDNVSAWprb9g:not(#spotify-light-mode-specificity-bump) {
+  color: var(--text-subdued); /* css-var: var(--text-subdued) */
+}
+
+.cZRLycZ6hRaiDFQdipOR .MSBG9kJ6yMHLBCSUXrjS:hover:not(#spotify-light-mode-specificity-bump), .cZRLycZ6hRaiDFQdipOR .MSBG9kJ6yMHLBCSUXrjS:focus-within:not(#spotify-light-mode-specificity-bump), .cZRLycZ6hRaiDFQdipOR .MSBG9kJ6yMHLBCSUXrjS:active:not(#spotify-light-mode-specificity-bump) {
+  background-color: #ffffff00; /* hardcoded-color: #0000 → #ffffff00 */
+}
+
+.cZRLycZ6hRaiDFQdipOR .F5JAhDNFCmT9rYSjkAsk:not(#spotify-light-mode-specificity-bump) {
+  color: var(--text-subdued); /* css-var: var(--text-subdued) */
+}
+
+.CM5osugrpwX6_sIZJQSL:not(#spotify-light-mode-specificity-bump) {
+  --cinema-card-background: transparent; /* forwarded-reset: transparent */
+  --cinema-details-artwork-shadow: 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d; /* custom-property: 0 2px 4px #0000002e, 0 4px 12px #0000003d → 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d */
+  --text-subdued: var(--cinema-details-text-subdued, #7a7a7a); /* custom-property: var(--cinema-details-text-subdued, #b3b3b3) → var(--cinema-details-text-subdued, #7a7a7a) */
+  --essential-subdued: var(--cinema-details-text-subdued, #7a7a7a); /* custom-property: var(--cinema-details-text-subdued, #b3b3b3) → var(--cinema-details-text-subdued, #7a7a7a) */
+}
+
+.axGxn9cHCk9uetbLW81p > :not(:empty) ~ :not(:empty):not(#spotify-light-mode-specificity-bump) {
+  border-top: 1px solid #0000001a; /* hardcoded-color: 1px solid #ffffff1a → 1px solid #0000001a */
+}
+
+.O3KEs7PQQ2T7fxygo06M.O3KEs7PQQ2T7fxygo06M:not(#spotify-light-mode-specificity-bump) {
+  box-shadow: 0 4px 12px #ffffff4d; /* hardcoded-color: 0 4px 12px #0000004d → 0 4px 12px #ffffff4d */
 }
 
 .tajM7ImPNnzgJ1cKfOTw:not(#spotify-light-mode-specificity-bump) {
@@ -2523,32 +2720,30 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
 }
 
 .ocKuSZLY2AJ_0oVg2ZuU:not(#spotify-light-mode-specificity-bump) {
-  background-color: var(--cinema-control-base, var(--background-tinted-base)); /* css-var: var(--cinema-control-base, var(--background-tinted-base)) */
+  background-color: #0000001a; /* hardcoded-color: #ffffff1a → #0000001a */
 }
 
 .ocKuSZLY2AJ_0oVg2ZuU:hover:not(#spotify-light-mode-specificity-bump), .ocKuSZLY2AJ_0oVg2ZuU:focus-visible:not(#spotify-light-mode-specificity-bump), .ocKuSZLY2AJ_0oVg2ZuU.Dogu9XnS3KQyNnT0nDtF:not(#spotify-light-mode-specificity-bump) {
-  background-color: var(
-    --cinema-control-highlight,
-    var(--background-tinted-highlight)
-  ); /* css-var: var(
-    --cinema-control-highlight,
-    var(--background-tinted-highlight)
-  ) */
+  background-color: #00000024; /* hardcoded-color: #ffffff24 → #00000024 */
 }
 
 .ocKuSZLY2AJ_0oVg2ZuU:active:not(#spotify-light-mode-specificity-bump) {
-  background-color: var(--cinema-control-press, var(--background-tinted-press)); /* css-var: var(--cinema-control-press, var(--background-tinted-press)) */
+  background-color: #00000036; /* hardcoded-color: #ffffff36 → #00000036 */
 }
 
-.VJsJRIVTUoT_VuYvPyWs:not(#spotify-light-mode-specificity-bump), .J6ZjQmBrfETLclnigKLZ:not(#spotify-light-mode-specificity-bump) {
-  box-shadow: 0 52px 52px -20px #ffffff4d,
-    0 4px 20px #ffffff1a; /* hardcoded-color: 0 52px 52px -20px #0000004d,
-    0 4px 20px #0000001a → 0 52px 52px -20px #ffffff4d,
-    0 4px 20px #ffffff1a */
+.IqxrrP0At79orTcDkGNP:not(#spotify-light-mode-specificity-bump) {
+  --tiltable-artwork-shadow: 0 4px 15px #ffffff4d, 0 0 4px #ffffff40; /* custom-property: 0 4px 15px #0000004d, 0 0 4px #00000040 → 0 4px 15px #ffffff4d, 0 0 4px #ffffff40 */
 }
 
 .VJsJRIVTUoT_VuYvPyWs:not(#spotify-light-mode-specificity-bump) {
   background-color: var(--background-tinted-base); /* css-var: var(--background-tinted-base) */
+}
+
+.J6ZjQmBrfETLclnigKLZ:not(#spotify-light-mode-specificity-bump) {
+  box-shadow: 0 52px 52px -20px #ffffff4d,
+    0 4px 20px #ffffff1a; /* hardcoded-color: 0 52px 52px -20px #0000004d,
+    0 4px 20px #0000001a → 0 52px 52px -20px #ffffff4d,
+    0 4px 20px #ffffff1a */
 }
 
 .__deMPcZuedjJ1xX64m0:not(#spotify-light-mode-specificity-bump) {
@@ -2675,6 +2870,102 @@ input:checked ~ .ZgpugrSQ4mYTFUFNxSgZ .c7cfA324G09TSXVvGMc1:not(#spotify-light-m
 .galvuBRXQOG77xGuJcEg:not(.e7ImsttGk_39oBn0DAJA)
   .T5NFzTv92rnJs1hRftVT:is(:has(.LQMBqfLEjs1PzWa9Yoh0:hover), :focus-visible):not(#spotify-light-mode-specificity-bump) {
   color: var(--text-subdued); /* css-var: var(--text-subdued) */
+}
+
+.MJkuAqZuP6GZBxLiAyTx .EYwZRPyJ4OMt7tf99_Zy .HYAjnIMHcP0dqsSgRjMi:not(#spotify-light-mode-specificity-bump) {
+  -webkit-mask-image: linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      #ffffff 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      #ffffff calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ); /* hardcoded-color: linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      black 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      black calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ) → linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      #ffffff 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      #ffffff calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ) */
+  -webkit-mask-image: linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      #ffffff 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      #ffffff calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ); /* hardcoded-color: linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      black 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      black calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ) → linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      #ffffff 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      #ffffff calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ) */
+  mask-image: linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      #ffffff 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      #ffffff calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ); /* hardcoded-color: linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      black 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      black calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ) → linear-gradient(
+      var(--tab-mask-direction),
+      var(--start-gradient-color) 52px,
+      #ffffff 68px
+    ),
+    linear-gradient(
+      var(--tab-mask-direction),
+      #ffffff calc(100% - 56px),
+      var(--end-gradient-color) calc(100% - 40px)
+    ) */
+}
+
+.L2QdoCGZkm2dYt_0F1Ow:not(#spotify-light-mode-specificity-bump) {
+  --chevrons-button-color: #0000001a; /* custom-property: #ffffff1a → #0000001a */
+  --chevrons-button-hover-color: #00000024; /* custom-property: #ffffff24 → #00000024 */
+}
+
+.MJkuAqZuP6GZBxLiAyTx .L2QdoCGZkm2dYt_0F1Ow > :active:not(#spotify-light-mode-specificity-bump) {
+  background-color: #00000036; /* hardcoded-color: #ffffff36 → #00000036 */
 }
 
 .tZHMQZqGD0S1oDQzZFhm:not(#spotify-light-mode-specificity-bump) {
