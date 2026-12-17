@@ -2481,6 +2481,13 @@ a.pxo4kvoArJpVFHxcPeHe:hover {
   left: 0;
   overflow: hidden;
 }
+.ee1sIgA0b44Uu5Z2vRlo {
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+}
+.ee1sIgA0b44Uu5Z2vRlo:active {
+  cursor: grabbing;
+}
 .TMEFoQqh98VGMEk29fFX {
   flex: 0 0 100%;
   justify-content: center;
@@ -3854,4 +3861,4 @@ a.pxo4kvoArJpVFHxcPeHe:hover {
 .o1nK0kDjqxVL2lhO07Zg {
   border-radius: 8px;
 }
-/*# sourceMappingURL=xpui-root-dialogs.427ae7c8.css.map*/
+/*# sourceMappingURL=xpui-root-dialogs.26f64ec8.css.map*/

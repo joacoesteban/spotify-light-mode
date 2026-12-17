@@ -327,6 +327,13 @@
   left: 0;
   overflow: hidden;
 }
+.ee1sIgA0b44Uu5Z2vRlo {
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+}
+.ee1sIgA0b44Uu5Z2vRlo:active {
+  cursor: grabbing;
+}
 .TMEFoQqh98VGMEk29fFX {
   flex: 0 0 100%;
   justify-content: center;
@@ -1548,4 +1555,4 @@
 .yqlkJhK2iu7pG_ILdid3 {
   width: 35%;
 }
-/*# sourceMappingURL=xpui-routes-artist.59cb042e.css.map*/
+/*# sourceMappingURL=xpui-routes-artist.a3337863.css.map*/

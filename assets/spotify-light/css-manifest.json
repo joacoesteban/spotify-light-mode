@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.b881f33e__mobile-web-player.5c887bb4",
+  "snapshotVersion": "spotify-player.web-player.287765b5__mobile-web-player.5c887bb4",
   "source": {
-    "fingerprint": "sha256:a4b68c4f22aae9c83030de756bcf5c93a306a852e0fdf3d9af22b7256386c2de",
+    "fingerprint": "sha256:749885483548a9d35545cf52d3362a5012b8a7551118077e45cc1e9990e0539a",
     "targets": {
       "desktop": [
         {
@@ -9,6 +9,12 @@
           "relativePath": "desktop/1325.css",
           "sha256": "bf420368eb287ec53686c238df206f146e5345bc0a9dddf997b763ae37d963cc",
           "byteLength": 18690
+        },
+        {
+          "fileName": "1568.css",
+          "relativePath": "desktop/1568.css",
+          "sha256": "530f9bb63878c90b7932a6f16ed2458e3567ecf355d3f07ef564d83c7eb96396",
+          "byteLength": 22066
         },
         {
           "fileName": "1967.css",
@@ -75,12 +81,6 @@
           "relativePath": "desktop/6617.css",
           "sha256": "afd7e117cb75e1367ef830e5de51b277ab154963b1f5f6f92f769f4e31cb5066",
           "byteLength": 11453
-        },
-        {
-          "fileName": "7013.css",
-          "relativePath": "desktop/7013.css",
-          "sha256": "27b20f5dd09a9d564143a3b9d8545cf1f66b9edb7f6b5e58770e74cfdb76e349",
-          "byteLength": 22015
         },
         {
           "fileName": "7738.css",
@@ -319,8 +319,8 @@
         {
           "fileName": "xpui-root-dialogs.css",
           "relativePath": "desktop/xpui-root-dialogs.css",
-          "sha256": "08d2dfe8e057794c37c74c7c2482218337000ebfd9c03a053bd521ec9978c93c",
-          "byteLength": 84628
+          "sha256": "679e159347342cd8fc2b3907fd14c5c640fa5683ad66ae834b77f9d4c1dcc06b",
+          "byteLength": 84757
         },
         {
           "fileName": "xpui-routes-album-prerelease.css",
@@ -343,8 +343,8 @@
         {
           "fileName": "xpui-routes-artist.css",
           "relativePath": "desktop/xpui-routes-artist.css",
-          "sha256": "334ec31baf7076c68ec1a39cd18c11314976da92b1f9f5067a1b0bd59f1f7838",
-          "byteLength": 31543
+          "sha256": "8ed3570f8a280c3682bf862710e9a40dd470c98e4cc7a29a0b309c266a8ff7cb",
+          "byteLength": 31672
         },
         {
           "fileName": "xpui-routes-blend.css",
@@ -622,13 +622,19 @@
     }
   },
   "output": {
-    "fingerprint": "sha256:ee6b28ec80fb0b3f33f48583b6da752b7835bc81e6f16d793a6a91d3bbc756ef",
+    "fingerprint": "sha256:2ac656db69126486f147aece749040d8b5f2883d12ad5491235e83a6eacb3a34",
     "files": [
       {
         "fileName": "1325.css",
         "relativePath": "desktop/1325.css",
         "sha256": "9e8960d384b95507e03f5f4d4fbfd6aeb910c6c1e19e28dc7b96d2187ee7785c",
         "byteLength": 3066
+      },
+      {
+        "fileName": "1568.css",
+        "relativePath": "desktop/1568.css",
+        "sha256": "eab75f99a1b094d41453315a3408204218f83310e4cb173a853c42673ba8929a",
+        "byteLength": 7777
       },
       {
         "fileName": "1967.css",
@@ -695,12 +701,6 @@
         "relativePath": "desktop/6617.css",
         "sha256": "ea4975123698994913bf1b23dfcc130712199a994e40a044cbfc793b9718501b",
         "byteLength": 4575
-      },
-      {
-        "fileName": "7013.css",
-        "relativePath": "desktop/7013.css",
-        "sha256": "8d2e061195ba348d7bf0ce615736ab26952000520b184b6e4946a53b459a17af",
-        "byteLength": 7777
       },
       {
         "fileName": "7738.css",
