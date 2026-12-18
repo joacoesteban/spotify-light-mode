@@ -108,9 +108,8 @@ select:disabled:hover:not(#spotify-light-mode-specificity-bump) {
   background-color: var(--background-elevated-base); /* css-var: var(--background-elevated-base) */
 }
 
-.UkSZsENl4Mts6ZsgsLHJ .HS97bAROP6Z29PR89VeI:not(#spotify-light-mode-specificity-bump) {
-  background-color: var(--background-highlight); /* css-var: var(--background-highlight) */
-  box-shadow: inset 0 -32px 40px -24px #ffffff; /* hardcoded-color: inset 0 -32px 40px -24px #000 → inset 0 -32px 40px -24px #ffffff */
+.U2VlGYEASVaU5eUZWbKB .HS97bAROP6Z29PR89VeI:not(#spotify-light-mode-specificity-bump) {
+  color: var(--text-subdued); /* css-var: var(--text-subdued) */
 }
 
 .Lz7l41kpoV7QIjnaD7RP:not(#spotify-light-mode-specificity-bump) {

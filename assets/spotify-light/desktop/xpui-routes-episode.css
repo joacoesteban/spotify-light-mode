@@ -85,6 +85,11 @@
     var(--background-noise) */
 }
 
+.Da7vgca6klsQfKIfuypZ:not(#spotify-light-mode-specificity-bump) {
+  color: #000000; /* hardcoded-color: #fff → #000000 */
+  background: #ffffff80; /* hardcoded-color: #00000080 → #ffffff80 */
+}
+
 .cinAxqVscKL4hLkadgim:not(#spotify-light-mode-specificity-bump) {
   color: var(--text-subdued); /* css-var: var(--text-subdued) */
 }

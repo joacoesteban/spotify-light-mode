@@ -239,12 +239,12 @@ select:disabled:hover {
   }
 }
 .Yj7XQEE3txF07dVGHVQ5 {
+  left: var(--equalizer-gain-label-left, -50px);
   text-align: left;
   font-size: 14px;
   font-weight: 700;
   display: block;
   position: absolute;
-  left: -50px;
 }
 .ziWcC59_WuMiygcggka9 {
   top: -10px;
@@ -393,18 +393,8 @@ select:disabled:hover {
   color: var(--text-subdued);
   background-color: var(--background-elevated-base);
 }
-.UkSZsENl4Mts6ZsgsLHJ .vg8j7Mn84_Wf5305Mi7g {
-  background-color: unset;
-}
 .HS97bAROP6Z29PR89VeI {
-  align-self: center;
-  width: 100%;
   padding: 55px;
-}
-.UkSZsENl4Mts6ZsgsLHJ .HS97bAROP6Z29PR89VeI {
-  background-color: var(--background-highlight);
-  border-radius: 8px 8px 0 0;
-  box-shadow: inset 0 -32px 40px -24px #000;
 }
 .SrI0Wh9HuBf0wbC9n4MA {
   flex-wrap: wrap;
@@ -416,31 +406,41 @@ select:disabled:hover {
 .uNoX53zEZ3wsZtD2XaEb {
   align-self: flex-end;
 }
-.UkSZsENl4Mts6ZsgsLHJ {
-  position: relative;
+.U2VlGYEASVaU5eUZWbKB {
+  padding: 0;
+  container: equalizer-download/inline-size;
+}
+.U2VlGYEASVaU5eUZWbKB .HS97bAROP6Z29PR89VeI {
+  --equalizer-gain-label-left: -31px;
+  color: var(--text-subdued);
 }
 .Lz7l41kpoV7QIjnaD7RP {
   background-color: var(--background-elevated-highlight);
   border-radius: 8px;
   flex-direction: column;
   gap: 8px;
-  margin: 0 -24px;
-  padding: 26px 16px;
+  padding: 26px 24px;
   display: flex;
 }
-.rV6JgykjL9eNSG7svaef {
-  flex-direction: column;
-  align-items: center;
+.BqUuwsSawwiMLRCSXIf7 {
+  justify-items: start;
   gap: 16px;
-  display: flex;
-}
-@container (width>=600px) {
-  .rV6JgykjL9eNSG7svaef {
-    flex-direction: row;
-  }
+  display: grid;
 }
 .L35Ug8BJBm9HH7mc5l65 {
   white-space: nowrap;
+}
+@container equalizer-download (width>=600px) {
+  .U2VlGYEASVaU5eUZWbKB .HS97bAROP6Z29PR89VeI {
+    --equalizer-gain-label-left: initial;
+    padding-left: 104px;
+    padding-right: 54px;
+  }
+  .BqUuwsSawwiMLRCSXIf7 {
+    grid-template-columns: minmax(0, 480px) auto;
+    justify-content: space-between;
+    align-items: center;
+  }
 }
 .QdKqYtHHigbqV7lNymcq {
   margin-top: 56px;
@@ -460,4 +460,4 @@ select:disabled:hover {
   gap: 4px;
   display: inline-flex;
 }
-/*# sourceMappingURL=xpui-routes-web-settings.e5403197.css.map*/
+/*# sourceMappingURL=xpui-routes-web-settings.b61081d5.css.map*/

@@ -2074,6 +2074,22 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
   color: #000000; /* hardcoded-color: #fff → #000000 */
 }
 
+.EXSdCVBWlzav7Ya0l4EQ:not(#spotify-light-mode-specificity-bump) {
+  background: var(--song-video-switch-background, #ffffff4d); /* hardcoded-color: var(--song-video-switch-background, #0000004d) → var(--song-video-switch-background, #ffffff4d) */
+}
+
+.UrxUcC3I8CGGyz1dlJkg:not(#spotify-light-mode-specificity-bump) {
+  background: var(--song-video-switch-selected-background, #000000); /* hardcoded-color: var(--song-video-switch-selected-background, #fff) → var(--song-video-switch-selected-background, #000000) */
+}
+
+.ZG1Cfzt82cj_XUqBM7XS:not(#spotify-light-mode-specificity-bump) {
+  color: var(--text-base); /* css-var: var(--text-base) */
+}
+
+.ZG1Cfzt82cj_XUqBM7XS[aria-pressed="true"]:not(#spotify-light-mode-specificity-bump) {
+  color: #ffffff; /* hardcoded-color: #000 → #ffffff */
+}
+
 .f2QsHkde442ONTa_L2en:not(#spotify-light-mode-specificity-bump), .f2QsHkde442ONTa_L2en:not(#spotify-light-mode-specificity-bump):before {
   background-color: var(--background-elevated-base); /* css-var: var(--background-elevated-base) */
 }
@@ -3037,6 +3053,14 @@ input:checked ~ .ZgpugrSQ4mYTFUFNxSgZ .c7cfA324G09TSXVvGMc1:not(#spotify-light-m
   background: linear-gradient(#ffffff00, #ffffff66); /* hardcoded-color: linear-gradient(#0000, #0006) → linear-gradient(#ffffff00, #ffffff66) */
 }
 
+.OBBEhw1PvaCaefgqePZc:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--background-base); /* css-var: var(--background-base) */
+}
+
+.OE205KPjd6v85y5fXGIO:not(#spotify-light-mode-specificity-bump) {
+  background: #ffffff; /* hardcoded-color: #000 → #ffffff */
+}
+
 .lir8ChWn_FrpZCvOZlBs:not(#spotify-light-mode-specificity-bump) {
   --cinema-queue-artwork-shadow: 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d; /* custom-property: 0 2px 4px #0000002e, 0 4px 12px #0000003d → 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d */
 }
@@ -3051,6 +3075,10 @@ input:checked ~ .ZgpugrSQ4mYTFUFNxSgZ .c7cfA324G09TSXVvGMc1:not(#spotify-light-m
     linear-gradient(180deg, #ffffff00 0%, #ffffff99 100%), var(--cinema-mode-bg-image); /* hardcoded-color: linear-gradient(90deg, #0000004d 0%, #000000e6 100%),
     linear-gradient(180deg, #0000 0%, #0009 100%), var(--cinema-mode-bg-image) → linear-gradient(90deg, #ffffff4d 0%, #ffffffe6 100%),
     linear-gradient(180deg, #ffffff00 0%, #ffffff99 100%), var(--cinema-mode-bg-image) */
+}
+
+.juqTPfWJFSuTkogTFrW0:not(#spotify-light-mode-specificity-bump) {
+  --cinema-shelf-backdrop: #ffffff; /* custom-property: #000 → #ffffff */
 }
 
 .Kx94YQtiJNrpz28E0OS4 > *:not(#spotify-light-mode-specificity-bump) {

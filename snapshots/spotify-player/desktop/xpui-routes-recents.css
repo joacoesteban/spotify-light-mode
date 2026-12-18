@@ -329,7 +329,7 @@ html[dir="rtl"] .pOpsVh6gpVnbZUA0dtnI {
   grid-template-rows: 1fr;
 }
 .XrObJoLVj9NvBiiBTT1x {
-  height: fit-content;
+  min-height: 0;
   overflow: hidden;
 }
 .VCbuWaj1tFDfABklHKJB {
@@ -363,4 +363,4 @@ html[dir="rtl"] .pOpsVh6gpVnbZUA0dtnI {
 .Xtc7gC677d_uP3S0IEQl {
   margin-top: var(--encore-spacing-looser-3);
 }
-/*# sourceMappingURL=xpui-routes-recents.9a27c095.css.map*/
+/*# sourceMappingURL=xpui-routes-recents.72da41c8.css.map*/
