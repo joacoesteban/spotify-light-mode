@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.35e0a56e__mobile-web-player.5c3fdb27",
+  "snapshotVersion": "spotify-player.web-player.c46c3d13__mobile-web-player.ebf9c105",
   "source": {
-    "fingerprint": "sha256:33699a03beaa9d6eff124a2f20c6bf2cddee772d035beac94f0745c398a7716b",
+    "fingerprint": "sha256:77b93764b184187b3cc0eb44957a2f82129828275a094a532fb061551ee3f631",
     "targets": {
       "desktop": [
         {
@@ -157,8 +157,8 @@
         {
           "fileName": "dwp-now-playing-bar.css",
           "relativePath": "desktop/dwp-now-playing-bar.css",
-          "sha256": "bc73c2062c79db9dd722e2a7631f25bff771e4c680da16aee5308dd113c2d86d",
-          "byteLength": 33736
+          "sha256": "44af0ef09aee76f5e5a11e51920db047e0f3d3526d85a9212166f958d0b20f3d",
+          "byteLength": 33783
         },
         {
           "fileName": "dwp-offline-empty-state.css",
@@ -295,8 +295,8 @@
         {
           "fileName": "web-player.css",
           "relativePath": "desktop/web-player.css",
-          "sha256": "edbec08512be645e9d41c755810faec13f8344687d8310e620d9b5226af412d1",
-          "byteLength": 665334
+          "sha256": "5f61b1a85c6a00c87520d062f5124a9dfeb4c83c48fcb85e2ea0c120fe046511",
+          "byteLength": 674310
         },
         {
           "fileName": "xpui-debug-window-contents.css",
@@ -622,7 +622,7 @@
     }
   },
   "output": {
-    "fingerprint": "sha256:0230b0101acc8ef14419e12f216eb991d3a76d0fe68864d5dca84e581c2ca0d7",
+    "fingerprint": "sha256:189c6dad8e3e2e6ba624978bf2e080b29d0a43af121d6754014ddad11f7e7802",
     "files": [
       {
         "fileName": "1325.css",
@@ -915,8 +915,8 @@
       {
         "fileName": "web-player.css",
         "relativePath": "desktop/web-player.css",
-        "sha256": "cbcca2dad6009255850a225991f409daa003ce69e169e5d3e0cb9b6d7c1c1938",
-        "byteLength": 295877
+        "sha256": "c35a56bcce75cf9918541a55bf1b5cc118049e26fe4313e93733acf0936e64b4",
+        "byteLength": 299413
       },
       {
         "fileName": "xpui-debug-window-contents.css",

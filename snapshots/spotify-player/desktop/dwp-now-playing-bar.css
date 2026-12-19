@@ -1444,7 +1444,7 @@ __workaround_element__ {
   transition: opacity 0.3s ease-in;
 }
 .GkZspcHt_sFR7ykry84w.Ab4NT3JSdqhfl8GkUbIQ {
-  opacity: 0;
+  opacity: var(--cinema-now-playing-bar-content-opacity, 0);
   transition: opacity 0.3s ease-out 0.5s;
 }
-/*# sourceMappingURL=dwp-now-playing-bar.edf4a1fb.css.map*/
+/*# sourceMappingURL=dwp-now-playing-bar.ba40a300.css.map*/
