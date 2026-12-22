@@ -1,6 +1,6 @@
 {
   "name": "spotify-light-mode",
-  "version": "1.7.26",
+  "version": "1.7.27",
   "description": "Bring light mode to Spotify's web player — always on, or only when your OS is in light mode.",
   "private": true,
   "scripts": {

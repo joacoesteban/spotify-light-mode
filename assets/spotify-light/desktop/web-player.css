@@ -1983,7 +1983,7 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
 }
 
 .YB4nIhPOvav5UGdqEK7G a:not(#spotify-light-mode-specificity-bump) {
-  color: #7a7a7a; /* hardcoded-color: #b3b3b3 → #7a7a7a */
+  color: var(--video-card-subtitle-color, #7a7a7a); /* hardcoded-color: var(--video-card-subtitle-color, #b3b3b3) → var(--video-card-subtitle-color, #7a7a7a) */
 }
 
 .LAaGNDj_hLBneUthmBdz:not(#spotify-light-mode-specificity-bump) {
@@ -2468,19 +2468,7 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
   outline: var(--panel-gap) solid #ffffff; /* hardcoded-color: var(--panel-gap) solid black → var(--panel-gap) solid #ffffff */
 }
 
-.HYeukz50skSa6huXMaXm:focus-visible:not(#spotify-light-mode-specificity-bump) {
-  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
-}
-
-.QUmAYrfB4Zko3Qc3X9uo:focus-visible:not(#spotify-light-mode-specificity-bump) {
-  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
-}
-
-.e41LLq58YEPssgizncEh:not(#spotify-light-mode-specificity-bump) {
-  background-color: var(--section-background-base); /* css-var: var(--section-background-base) */
-}
-
-.vMBnf9gWft4BhCKeJTwr:not(#spotify-light-mode-specificity-bump), .r17ERjd25OTZTkEkVPpg:not(#spotify-light-mode-specificity-bump) {
+.r17ERjd25OTZTkEkVPpg:not(#spotify-light-mode-specificity-bump) {
   background-color: var(--section-background-base); /* css-var: var(--section-background-base) */
 }
 
@@ -2498,6 +2486,22 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
 
 .dEX_zJtw31J8lSdErSzg:not(#spotify-light-mode-specificity-bump):after {
   background-image: linear-gradient(90deg, #ffffff00, #0000001a, #ffffff00); /* hardcoded-color: linear-gradient(90deg, #0000, #ffffff1a, #0000) → linear-gradient(90deg, #ffffff00, #0000001a, #ffffff00) */
+}
+
+.HYeukz50skSa6huXMaXm:focus-visible:not(#spotify-light-mode-specificity-bump) {
+  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
+}
+
+.QUmAYrfB4Zko3Qc3X9uo:focus-visible:not(#spotify-light-mode-specificity-bump) {
+  outline: 5px auto #73a9ff; /* hardcoded-color: 5px auto #3673d4 → 5px auto #73a9ff */
+}
+
+.e41LLq58YEPssgizncEh:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--section-background-base); /* css-var: var(--section-background-base) */
+}
+
+.vMBnf9gWft4BhCKeJTwr:not(#spotify-light-mode-specificity-bump) {
+  background-color: var(--section-background-base); /* css-var: var(--section-background-base) */
 }
 
 .Vev32fPMmQVxBAYngnhL .z3xlEHreseWne_I5vNHz:not(#spotify-light-mode-specificity-bump) {
@@ -2690,12 +2694,36 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
   --essential-subdued: var(--cinema-details-text-subdued, #7a7a7a); /* custom-property: var(--cinema-details-text-subdued, #b3b3b3) → var(--cinema-details-text-subdued, #7a7a7a) */
 }
 
+.axGxn9cHCk9uetbLW81p:not(#spotify-light-mode-specificity-bump) {
+  --background-tinted-highlight: #00000024; /* custom-property: #ffffff24 → #00000024 */
+  --background-tinted-press: #00000036; /* custom-property: #ffffff36 → #00000036 */
+}
+
 .axGxn9cHCk9uetbLW81p > :not(:empty) ~ :not(:empty):not(#spotify-light-mode-specificity-bump) {
   border-top: 1px solid #0000001a; /* hardcoded-color: 1px solid #ffffff1a → 1px solid #0000001a */
 }
 
+.axGxn9cHCk9uetbLW81p > .k__xQ7wba99pVLJEqLMK:not(#spotify-light-mode-specificity-bump) {
+  --text-subdued: var(--cinema-details-text-subdued, #7a7a7a); /* custom-property: var(--cinema-details-text-subdued, #b3b3b3) → var(--cinema-details-text-subdued, #7a7a7a) */
+  --essential-subdued: var(--cinema-details-text-subdued, #7a7a7a); /* custom-property: var(--cinema-details-text-subdued, #b3b3b3) → var(--cinema-details-text-subdued, #7a7a7a) */
+}
+
 .O3KEs7PQQ2T7fxygo06M.O3KEs7PQQ2T7fxygo06M:not(#spotify-light-mode-specificity-bump) {
   box-shadow: 0 4px 12px #ffffff4d; /* hardcoded-color: 0 4px 12px #0000004d → 0 4px 12px #ffffff4d */
+}
+
+._97XpcnXHOfX9WT7hITv:not(#spotify-light-mode-specificity-bump) {
+  --text-subdued: #000000; /* custom-property: #fff → #000000 */
+}
+
+.W1J5BTqu_sCPdNK1zf6_:not(#spotify-light-mode-specificity-bump) {
+  box-shadow: 0 15px 16px -8px #ffffff1a,
+    0 15px 15px -3px #ffffff3b,
+    0 4px 9px #ffffff40; /* hardcoded-color: 0 15px 16px -8px #0000001a,
+    0 15px 15px -3px #0000003b,
+    0 4px 9px #00000040 → 0 15px 16px -8px #ffffff1a,
+    0 15px 15px -3px #ffffff3b,
+    0 4px 9px #ffffff40 */
 }
 
 .tajM7ImPNnzgJ1cKfOTw:not(#spotify-light-mode-specificity-bump) {
@@ -2703,6 +2731,10 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
   --background-tinted-highlight: #00000024; /* custom-property: #ffffff24 → #00000024 */
   --background-tinted-press: #00000036; /* custom-property: #ffffff36 → #00000036 */
   --text-base: #000000; /* custom-property: #fff → #000000 */
+}
+
+.N1DEJy5OmruvFnoMe117:not(#spotify-light-mode-specificity-bump) {
+  --video-card-subtitle-color: #7a7a7a; /* custom-property: #b3b3b3 → #7a7a7a */
 }
 
 .dkpPXAh0gf3yw4iUxU4j .JlKtx5k9aWL18zwPMPuA:not(#spotify-light-mode-specificity-bump) {
@@ -2856,6 +2888,18 @@ dialog:not(#spotify-light-mode-specificity-bump)::backdrop {
 .__deMPcZuedjJ1xX64m0:not(#spotify-light-mode-specificity-bump) {
   color: #000000b3; /* hardcoded-color: #ffffffb3 → #000000b3 */
   border: none; /* forwarded-reset: none */
+}
+
+.fv2U0V_v_HMf_MXFSxEX .tYVVBnVusUB33RZbqi_Q:not(#spotify-light-mode-specificity-bump) {
+  background-color: color-mix(
+    in srgb,
+    var(--background-base) 88%,
+    var(--text-base)
+  ); /* css-var: color-mix(
+    in srgb,
+    var(--background-base) 88%,
+    var(--text-base)
+  ) */
 }
 
 .v_jgr2jt0UYOcyjOKzZa:not(#spotify-light-mode-specificity-bump) {
@@ -3156,6 +3200,14 @@ input:checked ~ .ZgpugrSQ4mYTFUFNxSgZ .c7cfA324G09TSXVvGMc1:not(#spotify-light-m
   background: #ffffff; /* hardcoded-color: #000 → #ffffff */
 }
 
+.OkhCmDhHLKvC2WJJLGJB:not(#spotify-light-mode-specificity-bump) {
+  --cinema-queue-artwork-shadow: 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d; /* custom-property: 0 2px 4px #0000002e, 0 4px 12px #0000003d → 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d */
+}
+
+.xWfuYBUUbC50Gm0C7Egw:not(#spotify-light-mode-specificity-bump) {
+  --cinema-details-text-subdued: #7a7a7a; /* custom-property: #b3b3b3 → #7a7a7a */
+}
+
 .lir8ChWn_FrpZCvOZlBs:not(#spotify-light-mode-specificity-bump) {
   --cinema-queue-artwork-shadow: 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d; /* custom-property: 0 2px 4px #0000002e, 0 4px 12px #0000003d → 0 2px 4px #ffffff2e, 0 4px 12px #ffffff3d */
 }
@@ -3174,6 +3226,47 @@ input:checked ~ .ZgpugrSQ4mYTFUFNxSgZ .c7cfA324G09TSXVvGMc1:not(#spotify-light-m
 
 .juqTPfWJFSuTkogTFrW0:not(#spotify-light-mode-specificity-bump) {
   --cinema-shelf-backdrop: #ffffff; /* custom-property: #000 → #ffffff */
+}
+
+.wxZGWt98hnnvNLxXLpsK:not(#spotify-light-mode-specificity-bump) {
+  -webkit-mask-image: linear-gradient(
+      #ffffff00,
+      #ffffff26 4px,
+      #ffffff80 8px,
+      #ffffffd9 12px,
+      #ffffff 16px
+    ); /* hardcoded-color: linear-gradient(
+      #0000,
+      #00000026 4px,
+      #00000080 8px,
+      #000000d9 12px,
+      #000 16px
+    ) → linear-gradient(
+      #ffffff00,
+      #ffffff26 4px,
+      #ffffff80 8px,
+      #ffffffd9 12px,
+      #ffffff 16px
+    ) */
+  mask-image: linear-gradient(
+      #ffffff00,
+      #ffffff26 4px,
+      #ffffff80 8px,
+      #ffffffd9 12px,
+      #ffffff 16px
+    ); /* hardcoded-color: linear-gradient(
+      #0000,
+      #00000026 4px,
+      #00000080 8px,
+      #000000d9 12px,
+      #000 16px
+    ) → linear-gradient(
+      #ffffff00,
+      #ffffff26 4px,
+      #ffffff80 8px,
+      #ffffffd9 12px,
+      #ffffff 16px
+    ) */
 }
 
 .Kx94YQtiJNrpz28E0OS4 > *:not(#spotify-light-mode-specificity-bump) {

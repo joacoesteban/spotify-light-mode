@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.b88ee5a7__mobile-web-player.7b6e2e4f",
+  "snapshotVersion": "spotify-player.web-player.327ef0a9__mobile-web-player.7b6e2e4f",
   "source": {
-    "fingerprint": "sha256:77b93764b184187b3cc0eb44957a2f82129828275a094a532fb061551ee3f631",
+    "fingerprint": "sha256:36b0e690b1b4dffe938c36d179d1c830cf09a37552e8ca3b845d494c59abc18c",
     "targets": {
       "desktop": [
         {
@@ -175,8 +175,8 @@
         {
           "fileName": "dwp-panel-section.css",
           "relativePath": "desktop/dwp-panel-section.css",
-          "sha256": "b538ea78c43b0ba5c41f425b18503d4df5f5cab2ca9558ef280bd5191f6829ae",
-          "byteLength": 48068
+          "sha256": "34e51bd75f8fb5f9ba59affdf788d82cfcb65baa933c196d60900b64b3d2f28d",
+          "byteLength": 45768
         },
         {
           "fileName": "dwp-premium-page.css",
@@ -295,8 +295,8 @@
         {
           "fileName": "web-player.css",
           "relativePath": "desktop/web-player.css",
-          "sha256": "5f61b1a85c6a00c87520d062f5124a9dfeb4c83c48fcb85e2ea0c120fe046511",
-          "byteLength": 674310
+          "sha256": "5f2de928e0059360baa95009700444819bc81d179068cfc34cf6dcab0a07ab25",
+          "byteLength": 681130
         },
         {
           "fileName": "xpui-debug-window-contents.css",
@@ -355,8 +355,8 @@
         {
           "fileName": "xpui-routes-buddy-feed.css",
           "relativePath": "desktop/xpui-routes-buddy-feed.css",
-          "sha256": "3636d1e1c7a3e2ee1247d20fef8ba9ac9f283afb7e7e47db377a3af9a8fb1e8b",
-          "byteLength": 14910
+          "sha256": "d2a7a2565b61890751fa8d0bb7edcdcd320370c8633241d820967ee388f8a341",
+          "byteLength": 15113
         },
         {
           "fileName": "xpui-routes-collection-concert-gallery.css",
@@ -622,7 +622,7 @@
     }
   },
   "output": {
-    "fingerprint": "sha256:189c6dad8e3e2e6ba624978bf2e080b29d0a43af121d6754014ddad11f7e7802",
+    "fingerprint": "sha256:3cfe01b18855d3152698bba63e7220683340d59026f55c0eaaec4aeb95dcf027",
     "files": [
       {
         "fileName": "1325.css",
@@ -915,8 +915,8 @@
       {
         "fileName": "web-player.css",
         "relativePath": "desktop/web-player.css",
-        "sha256": "c35a56bcce75cf9918541a55bf1b5cc118049e26fe4313e93733acf0936e64b4",
-        "byteLength": 299413
+        "sha256": "833686e5bb8a6bba280028dcd0086c65f7aff210f51684c949aa969de525762a",
+        "byteLength": 302553
       },
       {
         "fileName": "xpui-debug-window-contents.css",
