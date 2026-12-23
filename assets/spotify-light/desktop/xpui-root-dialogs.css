@@ -825,6 +825,23 @@ a.pxo4kvoArJpVFHxcPeHe:hover:not(#spotify-light-mode-specificity-bump) {
   color: #c2a0ff; /* hardcoded-color: #8400e7 → #c2a0ff */
 }
 
+.ArUZ7f2y3WtqMx6zAi6g:not(#spotify-light-mode-specificity-bump) {
+  color: var(--text-base); /* css-var: var(--text-base) */
+  background: #f1f1f1; /* hardcoded-color: #181818 → #f1f1f1 */
+}
+
+.usX61GkqWGn5dzR5gCJ0:not(#spotify-light-mode-specificity-bump) {
+  box-shadow: 0 12px 12px #ffffff40; /* hardcoded-color: 0 12px 12px #00000040 → 0 12px 12px #ffffff40 */
+}
+
+.DArzgMkgnEhXS7R64nWP:not(#spotify-light-mode-specificity-bump) {
+  box-shadow: 6px 6px 6px #ffffff33; /* hardcoded-color: 6px 6px 6px #0003 → 6px 6px 6px #ffffff33 */
+}
+
+.qZH81nCuZ0uboyhmEG9u:not(#spotify-light-mode-specificity-bump) {
+  box-shadow: 4px 7px 7px #ffffff33; /* hardcoded-color: 4px 7px 7px #0003 → 4px 7px 7px #ffffff33 */
+}
+
 .wSjm9aXapA0a6YFRBciO:not(#spotify-light-mode-specificity-bump) {
   background-color: #f1f1f1; /* hardcoded-color: #181818 → #f1f1f1 */
 }

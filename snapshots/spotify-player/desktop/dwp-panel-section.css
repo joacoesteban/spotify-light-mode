@@ -1945,40 +1945,7 @@ __workaround_element__ {
 .vyZQsPzNfUPcKYLK3OjC {
   opacity: 1;
 }
-.YobB51jI5MqFtV09iBY1 {
-  flex-direction: column;
-  gap: 16px;
-  display: flex;
-}
-.mwYXezHbftwPHuDMwczs {
-  flex-direction: column;
-  gap: 8px;
-  display: flex;
-}
-.QbpLj6PfiE38KRYPiy6m {
-  justify-content: space-between;
-  align-items: center;
-  display: flex;
-}
-.uXcwHFH4bFwdgu3M0IIQ {
-  flex-shrink: 0;
-  padding: 0;
-}
-.j0yIUrmrnlIxJNg7deBE {
-  margin-inline: -8px;
-}
-.j0yIUrmrnlIxJNg7deBE:hover .VVX1EdoM4Fm6DW_RHoF7,
-.j0yIUrmrnlIxJNg7deBE:focus-within .VVX1EdoM4Fm6DW_RHoF7 {
-  opacity: 1;
-}
-.VVX1EdoM4Fm6DW_RHoF7 {
-  opacity: 0;
-}
-@media (pointer: coarse) {
-  .VVX1EdoM4Fm6DW_RHoF7 {
-    opacity: 1;
-  }
-}
+.YobB51jI5MqFtV09iBY1,
 .owI4gt1kVOH6yrqRhRuA {
   flex-direction: column;
   gap: 16px;
@@ -2151,4 +2118,4 @@ __workaround_element__ {
   gap: 8px;
   display: flex;
 }
-/*# sourceMappingURL=dwp-panel-section.3ae885ae.css.map*/
+/*# sourceMappingURL=dwp-panel-section.9b15b3e9.css.map*/
