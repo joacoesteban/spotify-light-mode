@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.9e73002f__mobile-web-player.2d556b2a",
+  "snapshotVersion": "spotify-player.web-player.702c8a60__mobile-web-player.2d556b2a",
   "source": {
-    "fingerprint": "sha256:f541f973a783404360d051df27b001e4e3c5f8c726c91d47bc2de264129d278b",
+    "fingerprint": "sha256:50d212bb3bef7a8d627e2e0f5d9edc35296f0d006643b4fde35717a0ddf72f38",
     "targets": {
       "desktop": [
         {
@@ -47,12 +47,6 @@
           "byteLength": 13104
         },
         {
-          "fileName": "5309.css",
-          "relativePath": "desktop/5309.css",
-          "sha256": "4a4d198edba361b936170c539dd9c1e6ab84f216331c1f0947c26ec7678d79d9",
-          "byteLength": 22066
-        },
-        {
           "fileName": "5400.css",
           "relativePath": "desktop/5400.css",
           "sha256": "e447e91d7e042dbb8e60819086cc676393a33729041db64238a9b45878692489",
@@ -63,6 +57,12 @@
           "relativePath": "desktop/556.css",
           "sha256": "cf72d453d01a3f91467471ca9ca6ae67d8c5ff3660791ff4dc62411814bcd6d1",
           "byteLength": 15644
+        },
+        {
+          "fileName": "5750.css",
+          "relativePath": "desktop/5750.css",
+          "sha256": "f7f2bfbb470b937cbd38f67a321606920e6b5e83a98164b995359dd1edf67cc5",
+          "byteLength": 22066
         },
         {
           "fileName": "5835.css",
@@ -295,8 +295,8 @@
         {
           "fileName": "web-player.css",
           "relativePath": "desktop/web-player.css",
-          "sha256": "2c013ac550d09ec988b99f0376ac3d6d1cfa425af65079fa9fa9c22744697b6f",
-          "byteLength": 679327
+          "sha256": "86be2c0a7154047e1700623346ef76e9da5876ee19acaea468fe737bcf9d5a7d",
+          "byteLength": 679678
         },
         {
           "fileName": "xpui-debug-window-contents.css",
@@ -622,7 +622,7 @@
     }
   },
   "output": {
-    "fingerprint": "sha256:6bd7be07355acd7c01947c3d8a4fe967f55c544f5cd9c9e45191f75049df24b8",
+    "fingerprint": "sha256:a8b59f2ce67259634586ce0206d3fa1b75c59732f4b5329c9e58cd6c50141343",
     "files": [
       {
         "fileName": "1325.css",
@@ -667,12 +667,6 @@
         "byteLength": 4428
       },
       {
-        "fileName": "5309.css",
-        "relativePath": "desktop/5309.css",
-        "sha256": "1fc697ea3282cb6beff34c4738f767deecdfbb224e2170d39ab55a106a42a91b",
-        "byteLength": 7777
-      },
-      {
         "fileName": "5400.css",
         "relativePath": "desktop/5400.css",
         "sha256": "3b6e4a362bcb683eeacedf4342ee398588b56f2956e5760c115a7a41979983ad",
@@ -683,6 +677,12 @@
         "relativePath": "desktop/556.css",
         "sha256": "99c963224ae7f56bb75ef1f91d287d9c9372854a62415a9572f08ca3b724dc80",
         "byteLength": 4586
+      },
+      {
+        "fileName": "5750.css",
+        "relativePath": "desktop/5750.css",
+        "sha256": "93637d6b9f038e013f1174d1b8304ec7024e519e1e3ec3304d5fa2b16a639cb2",
+        "byteLength": 7777
       },
       {
         "fileName": "5835.css",
