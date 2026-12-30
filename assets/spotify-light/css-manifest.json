@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.0605686e__mobile-web-player.4311bbe3",
+  "snapshotVersion": "spotify-player.web-player.3ef94a5c__mobile-web-player.ded16849",
   "source": {
-    "fingerprint": "sha256:50d212bb3bef7a8d627e2e0f5d9edc35296f0d006643b4fde35717a0ddf72f38",
+    "fingerprint": "sha256:05f635d1480f519a87502e0cd52d292d2e3cf72acb2d1b769e8ae016aacba335",
     "targets": {
       "desktop": [
         {
@@ -71,16 +71,16 @@
           "byteLength": 1210
         },
         {
-          "fileName": "6014.css",
-          "relativePath": "desktop/6014.css",
-          "sha256": "46af8cf8870bd1e63271f6d558533b89b0b8f04e3cd885ce6e3dc231fa00c813",
-          "byteLength": 19940
-        },
-        {
           "fileName": "6617.css",
           "relativePath": "desktop/6617.css",
           "sha256": "afd7e117cb75e1367ef830e5de51b277ab154963b1f5f6f92f769f4e31cb5066",
           "byteLength": 11453
+        },
+        {
+          "fileName": "737.css",
+          "relativePath": "desktop/737.css",
+          "sha256": "0da2b36aba1b3ecb7ff63a9eca2639668f87f2f5790f5778dbc7b84a28342635",
+          "byteLength": 19939
         },
         {
           "fileName": "7738.css",
@@ -622,7 +622,7 @@
     }
   },
   "output": {
-    "fingerprint": "sha256:a8b59f2ce67259634586ce0206d3fa1b75c59732f4b5329c9e58cd6c50141343",
+    "fingerprint": "sha256:04d2e16b416ee8c15a56763cb8e46b5a5242b3f316ea1ada2dcea70fe7b9cc13",
     "files": [
       {
         "fileName": "1325.css",
@@ -691,16 +691,16 @@
         "byteLength": 824
       },
       {
-        "fileName": "6014.css",
-        "relativePath": "desktop/6014.css",
-        "sha256": "88cc864b7b10e573a846b25e4be42a6ab3df25dc1d3c558339806cf25f52fc3f",
-        "byteLength": 6139
-      },
-      {
         "fileName": "6617.css",
         "relativePath": "desktop/6617.css",
         "sha256": "ea4975123698994913bf1b23dfcc130712199a994e40a044cbfc793b9718501b",
         "byteLength": 4575
+      },
+      {
+        "fileName": "737.css",
+        "relativePath": "desktop/737.css",
+        "sha256": "d916d32c0dd76506a42972fb0f792fc6b99dfa91b43d318846be908c18c19366",
+        "byteLength": 6138
       },
       {
         "fileName": "7738.css",

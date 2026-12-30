@@ -10,8 +10,8 @@ import _7 from "./desktop/5400.css?inline";
 import _8 from "./desktop/556.css?inline";
 import _9 from "./desktop/5750.css?inline";
 import _10 from "./desktop/5835.css?inline";
-import _11 from "./desktop/6014.css?inline";
-import _12 from "./desktop/6617.css?inline";
+import _11 from "./desktop/6617.css?inline";
+import _12 from "./desktop/737.css?inline";
 import _13 from "./desktop/7738.css?inline";
 import _14 from "./desktop/8603.css?inline";
 import _15 from "./desktop/9449.css?inline";
@@ -120,8 +120,8 @@ export const lightModeStylesheetOverrides = [
   { sourceFileName: "556.css", css: _8 },
   { sourceFileName: "5750.css", css: _9 },
   { sourceFileName: "5835.css", css: _10 },
-  { sourceFileName: "6014.css", css: _11 },
-  { sourceFileName: "6617.css", css: _12 },
+  { sourceFileName: "6617.css", css: _11 },
+  { sourceFileName: "737.css", css: _12 },
   { sourceFileName: "7738.css", css: _13 },
   { sourceFileName: "8603.css", css: _14 },
   { sourceFileName: "9449.css", css: _15 },
