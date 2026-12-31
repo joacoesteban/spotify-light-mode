@@ -456,8 +456,10 @@ select:disabled:hover {
   display: flex;
 }
 .KeIIB42DiVu7_p51PRcQ {
+  vertical-align: top;
   align-items: center;
   gap: 4px;
+  margin-inline-start: 2px;
   display: inline-flex;
 }
-/*# sourceMappingURL=xpui-routes-web-settings.b61081d5.css.map*/
+/*# sourceMappingURL=xpui-routes-web-settings.49f52971.css.map*/

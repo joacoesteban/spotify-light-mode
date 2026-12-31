@@ -1,7 +1,7 @@
 {
-  "snapshotVersion": "spotify-player.web-player.3ef94a5c__mobile-web-player.ded16849",
+  "snapshotVersion": "spotify-player.web-player.8f01dab7__mobile-web-player.ded16849",
   "source": {
-    "fingerprint": "sha256:05f635d1480f519a87502e0cd52d292d2e3cf72acb2d1b769e8ae016aacba335",
+    "fingerprint": "sha256:5af2454c4a1f5af914ef8fe25b7f26d9628c7396e7914c66e2c8239a2d8cc997",
     "targets": {
       "desktop": [
         {
@@ -547,8 +547,8 @@
         {
           "fileName": "xpui-routes-web-settings.css",
           "relativePath": "desktop/xpui-routes-web-settings.css",
-          "sha256": "1f54c3eaddd79bdcd29c45b90d5cb4370066f0ed8a4bc20a67ae4c929720aa28",
-          "byteLength": 9583
+          "sha256": "15e58053175714e8b8ee753673498c382e8e2d0cec6ff2c4cf1798660f11c28d",
+          "byteLength": 9634
         },
         {
           "fileName": "xpui-routes-your-library-x.css",
